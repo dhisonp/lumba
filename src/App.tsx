@@ -109,7 +109,6 @@ function Masthead({ compact }: { compact: boolean }) {
             <li key={item.href} className="flex-1 border-r border-black last:border-r-0">
               <Link
                 href={item.href}
-                aria-label={`${item.label} section`}
                 className="flex min-h-11 items-center justify-center font-mono text-xs uppercase tracking-wide text-black hover:bg-black hover:text-white"
               >
                 {item.label}
@@ -131,9 +130,9 @@ function Masthead({ compact }: { compact: boolean }) {
             today.
           </p>
           <ul className="mt-4 max-w-prose space-y-1 font-text text-sm text-black">
-            <li>Browse by place or catch up on the latest entries</li>
-            <li>See how recent nearby reports are and whether they are worth watching</li>
-            <li>Read the sourced backstory on a headline you heard about</li>
+            <li className="flex gap-2"><span aria-hidden="true" className="font-mono">→</span>Browse by place or catch up on the latest entries</li>
+            <li className="flex gap-2"><span aria-hidden="true" className="font-mono">→</span>See how recent nearby reports are and whether they are worth watching</li>
+            <li className="flex gap-2"><span aria-hidden="true" className="font-mono">→</span>Read the sourced backstory on a headline you heard about</li>
           </ul>
           <p className="mt-3 font-text text-sm text-gray-600">
             {events.length} curated events since {oldestYear}

@@ -8,7 +8,7 @@ interface SectionProps {
 /* A titled block of the page. Breathing room comes from the gap, not from rules. */
 export function Section({ id, title, lede, children }: SectionProps) {
   return (
-    <section id={id} aria-labelledby={`${id}-title`} className="scroll-mt-24 py-8 sm:py-10">
+    <section id={id} aria-labelledby={`${id}-title`} className="scroll-mt-28 py-8 sm:py-10">
       <h2 id={`${id}-title`} className="font-sans text-2xl font-bold tracking-tight text-black">
         {title}
       </h2>
