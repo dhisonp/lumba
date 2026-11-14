@@ -34,7 +34,7 @@ export function SourcesPage() {
   const links = events.reduce((n, e) => n + e.sources.length, 0);
 
   return (
-    <div className="space-y-6 py-8">
+    <div className="space-y-6 pb-8">
       <p className="font-text text-sm">
         <Link href="/" className="text-ocean-600 underline hover:text-gray-600">
           <span className="font-mono">↑</span> Home

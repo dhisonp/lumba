@@ -25,7 +25,7 @@ export function PlacePage({ area }: { area: Area }) {
   const recentObservations = observations.filter((o) => daysBetween(o.observedOn, today) <= MONTH_DAYS);
 
   return (
-    <div className="py-8">
+    <div className="pb-8">
       <p className="font-text text-sm">
         <Link href="/#places" className="text-ocean-600 underline hover:text-gray-600">
           <span className="font-mono">↑</span> All waterfronts

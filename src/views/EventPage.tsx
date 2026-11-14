@@ -40,7 +40,7 @@ export function EventPage({ event }: { event: MarineEvent }) {
   const counts = event.animals.filter((a) => a.count !== null);
 
   return (
-    <article className="py-8">
+    <article className="pb-8">
       <p className="font-text text-sm">
         <Link href="/#feed" className="text-ocean-600 underline hover:text-gray-600">
           <span className="font-mono">↑</span> All news and sightings
