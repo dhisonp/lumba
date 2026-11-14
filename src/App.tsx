@@ -95,10 +95,13 @@ function Masthead({ compact }: { compact: boolean }) {
     <>
     <header className="sticky top-0 z-[1000] bg-white">
       <div className="flex items-center justify-between gap-3 px-4 pt-4 sm:px-6">
-        <Link href="/" className="font-mono text-sm font-bold uppercase tracking-wide text-black hover:underline">
+        <Link
+          href="/"
+          className="shrink-0 font-sans text-2xl font-bold tracking-tight text-black hover:underline sm:text-3xl"
+        >
           Lumba
         </Link>
-        <span className="font-mono text-xs text-gray-600">NYC marine log</span>
+        <span className="min-w-0 text-right font-mono text-xs leading-snug text-gray-600">NYC marine log</span>
       </div>
       <nav aria-label="Sections" className="mt-3 border-y border-black">
         <ul className="flex">
