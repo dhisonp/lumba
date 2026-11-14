@@ -159,7 +159,7 @@ function Feed({ filters }: { filters: Filters }) {
   return (
     <Section id="feed" title="News and sightings" lede="Curated reports with sources, plus headlines collected automatically every hour.">
       <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
-        <Field label="Place">
+        <Field label="Waters">
           {(control) => (
             <Select {...control} value={filters.area ?? ""} onChange={(e) => update({ area: (e.target.value || null) as AreaId | null })}>
               <option value="">All waters</option>
@@ -171,7 +171,7 @@ function Feed({ filters }: { filters: Filters }) {
             </Select>
           )}
         </Field>
-        <Field label="Animal">
+        <Field label="Animals">
           {(control) => (
             <Select {...control} value={filters.animal ?? ""} onChange={(e) => update({ animal: (e.target.value || null) as AnimalGroup | null })}>
               <option value="">All animals</option>
