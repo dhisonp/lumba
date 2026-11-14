@@ -11,7 +11,7 @@ export function Callout({ tone, code, children }: CalloutProps) {
   return (
     <div
       className={cn(
-        "flex items-baseline gap-2 border px-2 py-1.5",
+        "flex flex-col gap-2 border px-3 py-3 sm:flex-row sm:items-baseline sm:gap-3",
         toneBorder[tone],
         toneSurface[tone]
       )}
