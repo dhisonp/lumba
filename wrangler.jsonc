@@ -12,7 +12,7 @@
       "binding": "DB",
       "database_name": "lumba",
       // Replace with the id printed by `npx wrangler d1 create lumba` before the first deploy.
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "eb775999-9f55-47bf-af9f-32581970c57c",
       "migrations_dir": "migrations"
     }
   ],
