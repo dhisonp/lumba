@@ -98,7 +98,7 @@ function Masthead({ compact }: { compact: boolean }) {
         <Link href="/" className="font-mono text-sm font-bold uppercase tracking-wide text-black hover:underline">
           Lumba
         </Link>
-        <span className="font-mono text-xs text-gray-600">NYC marine log · no ads</span>
+        <span className="font-mono text-xs text-gray-600">NYC marine log</span>
       </div>
       <nav aria-label="Sections" className="mt-3 border-y border-black">
         <ul className="flex">
