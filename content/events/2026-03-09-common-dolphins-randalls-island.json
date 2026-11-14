@@ -1,0 +1,39 @@
+{
+  "title": "Pod of common dolphins in the East River by Randall's Island",
+  "summary": "On March 9, 2026, a pod of short-beaked common dolphins was filmed in the East River near Randall's Island, close to Hell Gate. Coverage called it the largest group of the species seen in that channel in recent memory.",
+  "kind": "sighting",
+  "animals": [
+    {
+      "group": "dolphin",
+      "species": "Short-beaked common dolphin",
+      "count": null,
+      "countNote": "a 'pod'; no number given"
+    }
+  ],
+  "occurred": {
+    "start": "2026-03-09",
+    "end": null,
+    "precision": "day"
+  },
+  "area": "harbor",
+  "place": {
+    "precision": "area",
+    "label": "East River near Randall's Island / Hell Gate"
+  },
+  "evidence": "photo-video",
+  "basis": "Video posted by the @randallsisland X account.",
+  "certainty": "reported",
+  "caveats": "The pod size is not stated. I did not fetch the original NY Post report.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "Green Matters",
+      "title": "Watch large pod of dolphins appear in NYC's East River and turn the busy waterway into a playground",
+      "url": "https://www.greenmatters.com/pn/watch-large-pod-of-dolphins-appear-in-ny-cs-east-river-and-turn-the-busy-waterway-into-a-playground",
+      "publishedOn": "2026-03-12",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

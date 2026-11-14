@@ -1,0 +1,47 @@
+{
+  "title": "Federal notice proposes replacing right whale speed limits",
+  "summary": "In March 2026, the federal government published an advance notice of proposed rulemaking to amend the North Atlantic right whale vessel-strike rule. According to critics, it would replace the seasonal 10-knot speed limits, including the zone at the entrance to the Port of New York/New Jersey, with technology-based measures. Conservation groups called those measures unproven.",
+  "kind": "conservation",
+  "animals": [
+    {
+      "group": "whale",
+      "species": "North Atlantic right whale",
+      "count": null,
+      "countNote": null
+    }
+  ],
+  "occurred": {
+    "start": "2026-03-03",
+    "end": null,
+    "precision": "day"
+  },
+  "area": "ny-bight",
+  "place": {
+    "precision": "area",
+    "label": "Atlantic coast Seasonal Management Areas, including the Port of NY/NJ entrance"
+  },
+  "evidence": "official-notice",
+  "basis": "Federal Register ANPR 2026-04260; advocacy press release.",
+  "certainty": "confirmed",
+  "caveats": "The accessed source is an advocacy group. The NY/NJ port-entrance zone detail comes from a search snippet, not a fetched page. I could not determine whether the rule has since been finalized.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "Center for Biological Diversity",
+      "title": "Trump targets whale ship-strike protections",
+      "url": "https://biologicaldiversity.org/w/news/press-releases/trump-targets-whale-ship-strike-protections-2026-03-03/",
+      "publishedOn": "2026-03-03",
+      "type": "organization",
+      "access": "open"
+    },
+    {
+      "publisher": "Federal Register",
+      "title": "Advance Notice of Proposed Rulemaking to Amend the North Atlantic Right Whale Vessel Strike Reduction Rule",
+      "url": "https://www.federalregister.gov/documents/2026/03/04/2026-04260/advance-notice-of-proposed-rulemaking-to-amend-the-north-atlantic-right-whale-vessel-strike",
+      "publishedOn": "2026-03-04",
+      "type": "official",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

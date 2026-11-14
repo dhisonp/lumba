@@ -1,0 +1,39 @@
+{
+  "title": "New York adds shark-patrol drones on Long Island beaches",
+  "summary": "After the Jones Beach bite, Governor Hochul announced more shark surveillance at Long Island state park beaches ahead of July 4, 2025. Six drones were added to the 22 already in use, and the number of certified operators went from 40 to 48. Swimming is suspended until at least an hour after the last confirmed shark sighting.",
+  "kind": "conservation",
+  "animals": [
+    {
+      "group": "shark",
+      "species": null,
+      "count": null,
+      "countNote": null
+    }
+  ],
+  "occurred": {
+    "start": "2025-07-02",
+    "end": null,
+    "precision": "day"
+  },
+  "area": "li-south-shore",
+  "place": {
+    "precision": "area",
+    "label": "Long Island State Park ocean beaches"
+  },
+  "evidence": "official-notice",
+  "basis": "State announcement reported by the NY Daily News.",
+  "certainty": "confirmed",
+  "caveats": "The date is the article's publication date; the announcement may have come a day earlier.",
+  "story": "jones-beach-shark-2025",
+  "sources": [
+    {
+      "publisher": "New York Daily News (via Yahoo)",
+      "title": "Hochul announces more drones, staff to patrol for sharks on L.I. beaches",
+      "url": "https://www.yahoo.com/news/hochul-announces-more-drones-staff-214100481.html",
+      "publishedOn": "2025-07-02",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

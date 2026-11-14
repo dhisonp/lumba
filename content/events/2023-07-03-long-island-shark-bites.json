@@ -1,0 +1,39 @@
+{
+  "title": "Five shark bites in two days off Long Island over July Fourth",
+  "summary": "On July 3-4, 2023, five people were bitten in separate incidents at Robert Moses State Park, Kismet, Quogue, Fire Island Pines and off Cherry Grove/Sailor's Haven. Injuries were not life-threatening and officials suspected sand sharks; parks stepped up patrols afterward.",
+  "kind": "incident",
+  "animals": [
+    {
+      "group": "shark",
+      "species": "Suspected sand (sand tiger) shark",
+      "count": null,
+      "countNote": "Five bite incidents"
+    }
+  ],
+  "occurred": {
+    "start": "2023-07-03",
+    "end": "2023-07-04",
+    "precision": "day"
+  },
+  "area": "li-south-shore",
+  "place": {
+    "precision": "area",
+    "label": "Robert Moses State Park; Kismet, Fire Island Pines and Cherry Grove/Sailor's Haven (Fire Island); Quogue Village Beach"
+  },
+  "evidence": "news-report",
+  "basis": "Local TV compiling police/park reports.",
+  "certainty": "reported",
+  "caveats": "URL slug says 4 bites; page listed 5. Species not confirmed per bite.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "News 12 Long Island",
+      "title": "Park officials step up patrols after shark bites reported in 2 days in waters off the South Shore",
+      "url": "https://longisland.news12.com/park-officials-step-up-patrols-after-4-shark-bites-reported-in-2-days-in-waters-off-the-south-shore",
+      "publishedOn": "2023-07-05",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

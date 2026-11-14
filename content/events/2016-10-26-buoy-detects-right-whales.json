@@ -1,0 +1,51 @@
+{
+  "title": "New York Bight buoy detects endangered North Atlantic right whales",
+  "summary": "Months after deployment, the WCS/WHOI acoustic buoy off Long Island picked up North Atlantic right whale calls on two dates in autumn 2016. It also logged a sei whale and repeated fin whale detections during the same period.",
+  "kind": "acoustic",
+  "animals": [
+    {
+      "group": "whale",
+      "species": "North Atlantic right whale",
+      "count": null,
+      "countNote": "Acoustic detections on Oct 26 and Nov 14, 2016"
+    },
+    {
+      "group": "whale",
+      "species": "Sei whale",
+      "count": null,
+      "countNote": "Acoustic detection on Oct 31, 2016"
+    },
+    {
+      "group": "whale",
+      "species": "Fin whale",
+      "count": null,
+      "countNote": "Several detections since June 23, latest Nov 16, 2016"
+    }
+  ],
+  "occurred": {
+    "start": "2016-10-26",
+    "end": "2016-11-16",
+    "precision": "day"
+  },
+  "area": "ny-bight",
+  "place": {
+    "precision": "area",
+    "label": "New York Bight, WCS/WHOI acoustic buoy south of Fire Island"
+  },
+  "evidence": "acoustic-detection",
+  "basis": "WCS press release on acoustic buoy detections.",
+  "certainty": "confirmed",
+  "caveats": "Acoustic detections do not give animal counts.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "Wildlife Conservation Society",
+      "title": "Acoustic Buoy Now Detecting Rare Endangered Whales In New York Bight",
+      "url": "https://newsroom.wcs.org/News-Releases/articleType/ArticleView/articleId/9387/Acoustic-Buoy-Now-Detecting-Rare-Endangered-Whales-In-New-York-Bight.aspx",
+      "publishedOn": "2016-11-16",
+      "type": "organization",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

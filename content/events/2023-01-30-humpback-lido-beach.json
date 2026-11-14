@@ -1,0 +1,51 @@
+{
+  "title": "Dead humpback 'Luna' washes up at Lido Beach",
+  "summary": "A 35-foot male humpback washed up dead on Lido Beach early on Jan. 30, 2023, the third large whale to die on Long Island in about two months. Scientists sampled it the next day and federal officials said a vessel strike was the likely cause; NOAA identified it as a whale known as Luna.",
+  "kind": "stranding",
+  "animals": [
+    {
+      "group": "whale",
+      "species": "Humpback whale",
+      "count": 1,
+      "countNote": "Male, ~35 ft, ~14.5 tons"
+    }
+  ],
+  "occurred": {
+    "start": "2023-01-30",
+    "end": "2023-01-31",
+    "precision": "day"
+  },
+  "area": "li-south-shore",
+  "place": {
+    "precision": "named-place",
+    "label": "Lido Beach, Town of Hempstead, Nassau County",
+    "point": [
+      40.588,
+      -73.625
+    ]
+  },
+  "evidence": "stranding-response",
+  "basis": "Local news citing NOAA, NYS DEC and Town of Hempstead.",
+  "certainty": "confirmed",
+  "caveats": "Vessel strike was a preliminary finding; final necropsy results not reviewed. AMCS role in necropsy appears in search snippets but not on fetched pages.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "Long Island Press",
+      "title": "Humpback Whale Dies on Lido Beach",
+      "url": "https://longislandpress.com/2023/01/30/humpback-whale-dies-lido-beach",
+      "publishedOn": "2023-01-30",
+      "type": "news",
+      "access": "open"
+    },
+    {
+      "publisher": "WABC-TV (ABC7 New York)",
+      "title": "Dead whale washed up on Lido Beach likely killed by boat, scientists say",
+      "url": "https://abc7ny.com/dead-whale-lido-beach-necropsy-death/12757453",
+      "publishedOn": "2023-02-01",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

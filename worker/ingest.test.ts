@@ -1,0 +1,48 @@
+import { describe, expect, it } from "vitest";
+import { classify } from "./classify";
+import { feeds, splitPublisher } from "./ingest";
+import { parseRss } from "./rss";
+
+describe("parseRss", () => {
+  it("reads CDATA, entities and dates", () => {
+    const xml = `<rss><channel><item><title><![CDATA[Whale &amp; friends]]></title>
+      <link>https://example.com/a</link><pubDate>Thu, 12 Nov 2026 22:10:04 GMT</pubDate>
+      <description>&lt;p&gt;Hi&lt;/p&gt;</description><source url="https://nypost.com">New York Post</source></item>
+      <item><title>No link</title></item>
+      <item><title>Old scheme</title><link>http://patch.com/x</link></item></channel></rss>`;
+    expect(parseRss(xml)).toEqual([
+      { title: "Whale & friends", link: "https://example.com/a", publishedAt: "2026-11-12T22:10:04.000Z", description: "Hi", source: "New York Post" },
+      { title: "Old scheme", link: "https://patch.com/x", publishedAt: null, description: "", source: null },
+    ]);
+  });
+});
+
+describe("splitPublisher", () => {
+  it("strips the Google News publisher suffix", () => {
+    const google = feeds.find((f) => f.publisher === null)!;
+    const item = { title: "Humpback whale spotted in NYC waters - New York Post", link: "", publishedAt: null, description: "", source: "New York Post" };
+    expect(splitPublisher(item, google)).toEqual({ title: "Humpback whale spotted in NYC waters", publisher: "New York Post" });
+  });
+});
+
+describe("classify", () => {
+  const cases: [string, ReturnType<typeof classify>][] = [
+    ["Be sea-ing you: humpback whale spotted in New York's Hudson River", { area: "hudson-west-side", groups: ["whale"], kind: "sighting" }],
+    ["Whale Washes Up on Rockaway Beach Following Suspected Vessel Strike", { area: "rockaway-jamaica-bay", groups: ["whale"], kind: "stranding" }],
+    ["Pod of dolphins seen swimming in New York's East River", { area: "harbor", groups: ["dolphin"], kind: "sighting" }],
+    ["Pancake the rescued sea turtle released on Coney Island beach", { area: "harbor", groups: ["turtle"], kind: "rescue" }],
+    ["Swimmer bitten by shark at Jones Beach", { area: "li-south-shore", groups: ["shark"], kind: "incident" }],
+    ["Humpback whale makes dramatic return to New York City", { area: null, groups: ["whale"], kind: "sighting" }],
+  ];
+  it.each(cases)("tags %s", (title, expected) => expect(classify(title, "")).toEqual(expected));
+
+  it.each([
+    "Long Island University Sharks Scores, Stats and Highlights",
+    "Ex-Navy SEAL claims victory as US Senate runoff between Hudson, Moore appears likely",
+    "To eat or be eaten? The dilemma facing ringed seals in Hudson Bay",
+    "Long Island Man Accused Of Illegal Capture Of Great White Shark Off Cape Cod",
+    "Jets fall to Miami Dolphins at MetLife",
+    "Whale watching season opens in Monterey",
+    "New ice rink opens in Brooklyn",
+  ])("rejects %s", (title) => expect(classify(title, "")).toBeNull());
+});

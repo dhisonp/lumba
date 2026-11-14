@@ -1,0 +1,47 @@
+{
+  "title": "Gotham Whale logs its 500th humpback in NYC waters",
+  "summary": "Gotham Whale announced that its New York City Humpback Whale Catalog, started in 2012, now holds 500 individual humpbacks, each identified by the pattern under its tail. The group now documents about 80 to 100 individual whales a year, compared with 10 to 30 before 2018.",
+  "kind": "research",
+  "animals": [
+    {
+      "group": "whale",
+      "species": "Humpback whale",
+      "count": null,
+      "countNote": "cumulative individuals in the catalog since 2012"
+    }
+  ],
+  "occurred": {
+    "start": "2026-08-01",
+    "end": null,
+    "precision": "month"
+  },
+  "area": "harbor",
+  "place": {
+    "precision": "area",
+    "label": "New York City waters"
+  },
+  "evidence": "research-study",
+  "basis": "Photo-ID catalog maintained by Gotham Whale with whale-watch vessel contributions.",
+  "certainty": "confirmed",
+  "caveats": "Neither accessed source gives the date or exact place of the 500th whale's sighting. A search summary of FOX Weather said it was in July 2026, but I did not verify that. The date here is the month of the announcement.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "ABC7 New York",
+      "title": "500th humpback whale logged in NYC waters near Brooklyn Bridge",
+      "url": "https://abc7ny.com/post/nyc-whale-spotting-500th-humpback-spotted-waters-around-new-york-city/19625056/",
+      "publishedOn": "2026-08-05",
+      "type": "news",
+      "access": "open"
+    },
+    {
+      "publisher": "FOX 5 New York",
+      "title": "NYC reaches whale-sized milestone: 500th humpback whale spotted in waters",
+      "url": "https://www.fox5ny.com/news/500-humpback-whales-in-nyc-waters",
+      "publishedOn": "2026-08-04",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

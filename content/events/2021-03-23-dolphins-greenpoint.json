@@ -1,0 +1,43 @@
+{
+  "title": "Pair of dolphins seen in the East River off Greenpoint",
+  "summary": "Two dolphins were filmed surfacing in the East River near WNYC Transmitter Park in Greenpoint, Brooklyn. A WCS scientist commented on the unusual but not unprecedented visit.",
+  "kind": "sighting",
+  "animals": [
+    {
+      "group": "dolphin",
+      "species": null,
+      "count": 2,
+      "countNote": null
+    }
+  ],
+  "occurred": {
+    "start": "2021-03-23",
+    "end": null,
+    "precision": "day"
+  },
+  "area": "harbor",
+  "place": {
+    "precision": "named-place",
+    "label": "East River near WNYC Transmitter Park, Greenpoint, Brooklyn",
+    "point": [
+      40.7275,
+      -73.96
+    ]
+  },
+  "evidence": "photo-video",
+  "basis": "Resident video on Twitter reported by local TV.",
+  "certainty": "reported",
+  "caveats": "Species not confirmed on the fetched page (other coverage suggests bottlenose).",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "WABC-TV (ABC7 New York)",
+      "title": "New Yorkers spot rare pair of dolphins in East River",
+      "url": "https://abc7ny.com/dolphin-east-river-brooklyn-greenpoint/10443879",
+      "publishedOn": "2021-03-24",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

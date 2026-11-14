@@ -1,0 +1,43 @@
+{
+  "title": "Adult humpback washes up at Ditch Plains, Montauk",
+  "summary": "A fisherman saw a dead humpback about 40 feet long floating offshore late on June 25, 2026. It washed ashore at Ditch Plains around 6:30 a.m. the next morning. AMSEAS planned a necropsy for the following day, but the carcass was badly decomposed.",
+  "kind": "stranding",
+  "animals": [
+    {
+      "group": "whale",
+      "species": "Humpback whale",
+      "count": 1,
+      "countNote": "adult, about 40 feet"
+    }
+  ],
+  "occurred": {
+    "start": "2026-06-26",
+    "end": null,
+    "precision": "day"
+  },
+  "area": "li-south-shore",
+  "place": {
+    "precision": "named-place",
+    "label": "Ditch Plains, Montauk",
+    "point": [
+      41.0386,
+      -71.918
+    ]
+  },
+  "evidence": "stranding-response",
+  "basis": "Fisherman report; AMSEAS response.",
+  "certainty": "confirmed",
+  "caveats": "I did not find necropsy results.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "ABC7 New York",
+      "title": "Dead humpback whale washes ashore in Montauk, New York",
+      "url": "https://abc7ny.com/post/humpback-whale-washes-ashore-long-island-beach-montauk-ny/19388983/",
+      "publishedOn": "2026-06-26",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

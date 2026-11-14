@@ -1,0 +1,47 @@
+{
+  "title": "Woman seriously bitten by shark at Rockaway Beach; drones expanded",
+  "summary": "A 50-year-old woman was critically injured by a shark at Rockaway Beach, a bite that experts said was unprecedented at a NYC beach in many decades. Lifeguards cleared the water and police searched by helicopter, and the city expanded drone monitoring of its beaches.",
+  "kind": "incident",
+  "animals": [
+    {
+      "group": "shark",
+      "species": null,
+      "count": 1,
+      "countNote": null
+    }
+  ],
+  "occurred": {
+    "start": "2023-08-07",
+    "end": null,
+    "precision": "day"
+  },
+  "area": "rockaway-jamaica-bay",
+  "place": {
+    "precision": "area",
+    "label": "Rockaway Beach, Queens"
+  },
+  "evidence": "news-report",
+  "basis": "National news report citing city officials.",
+  "certainty": "confirmed",
+  "caveats": "Date inferred from 'Monday' in an Aug 8 article. Exact beach street and shark species not given. 'No bite at a NYC beach since at least the 1950s' appears in search snippets only.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "Fortune (AP)",
+      "title": "New York City Rockaway Beach shark attack, drone monitoring",
+      "url": "https://fortune.com/2023/08/08/new-york-city-rockaway-beach-shark-attack-drone-monitoring/",
+      "publishedOn": "2023-08-08",
+      "type": "news",
+      "access": "open"
+    },
+    {
+      "publisher": "NBC New York",
+      "title": "Drones to fly rest of summer over NYC beaches after serious shark bite, first in decades",
+      "url": "https://nbcnewyork.com/news/local/drones-to-fly-rest-of-summer-over-nyc-beaches-after-serious-shark-bite-first-in-decades/4585295",
+      "publishedOn": null,
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

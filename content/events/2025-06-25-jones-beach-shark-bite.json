@@ -1,0 +1,59 @@
+{
+  "title": "Swimmer bitten, likely by juvenile sand tiger shark, at Jones Beach",
+  "summary": "On June 25, 2025, a 20-year-old woman standing waist-deep at Jones Beach's Central Mall reported being bitten on the left foot and leg. Her injuries were minor. The state DEC consulted experts, who concluded a juvenile sand tiger shark was the most likely culprit. Swimming was halted and resumed the next morning.",
+  "kind": "incident",
+  "animals": [
+    {
+      "group": "shark",
+      "species": "Likely juvenile sand tiger shark",
+      "count": 1,
+      "countNote": "the victim did not see the animal"
+    }
+  ],
+  "occurred": {
+    "start": "2025-06-25",
+    "end": null,
+    "precision": "day"
+  },
+  "area": "li-south-shore",
+  "place": {
+    "precision": "named-place",
+    "label": "Central Mall beachfront, Jones Beach State Park",
+    "point": [
+      40.5895,
+      -73.5089
+    ]
+  },
+  "evidence": "official-notice",
+  "basis": "NYS Parks (OPRHP) report; DEC expert assessment of the bite.",
+  "certainty": "confirmed",
+  "caveats": "The exact date and time come from a search snippet of the state Parks release; the accessed article says only 'last week'.",
+  "story": "jones-beach-shark-2025",
+  "sources": [
+    {
+      "publisher": "New York Daily News (via Yahoo)",
+      "title": "Hochul announces more drones, staff to patrol for sharks on L.I. beaches",
+      "url": "https://www.yahoo.com/news/hochul-announces-more-drones-staff-214100481.html",
+      "publishedOn": "2025-07-02",
+      "type": "news",
+      "access": "open"
+    },
+    {
+      "publisher": "NYS Office of Parks, Recreation and Historic Preservation",
+      "title": "Press release r=2096",
+      "url": "https://www.parks.ny.gov/newsroom/press-releases/release.aspx?r=2096",
+      "publishedOn": null,
+      "type": "official",
+      "access": "open"
+    },
+    {
+      "publisher": "ABC7 New York",
+      "title": "Woman 'most likely' bitten by juvenile sand tiger shark at Jones Beach, officials say",
+      "url": "https://abc7ny.com/post/woman-most-bitten-juvenile-sand-tiger-shark-jones-beach-nassau-county-officials-say/16864569/",
+      "publishedOn": null,
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

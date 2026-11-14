@@ -1,0 +1,47 @@
+{
+  "title": "Drones spot sharks off Rockaway on July 4th, forcing closures",
+  "summary": "On July 4, 2025, drones and lifeguards spotted two sharks near Beach 32nd Street just before 11:30 a.m., another 'marine animal' at Beach 144th Street, and a later sighting at Beach 30th Street, which closed for an hour. Officials said the sharks came very close to beachgoers. No injuries were reported.",
+  "kind": "advisory",
+  "animals": [
+    {
+      "group": "shark",
+      "species": null,
+      "count": 2,
+      "countNote": "two near Beach 32nd St, plus an unidentified marine animal at Beach 144th St"
+    }
+  ],
+  "occurred": {
+    "start": "2025-07-04",
+    "end": null,
+    "precision": "day"
+  },
+  "area": "rockaway-jamaica-bay",
+  "place": {
+    "precision": "area",
+    "label": "Rockaway Beach, Beach 30th-32nd Streets (and Beach 144th St)"
+  },
+  "evidence": "official-notice",
+  "basis": "NYPD drone and lifeguard sightings; beach closure announced by Deputy Mayor Kaz Daughtry.",
+  "certainty": "confirmed",
+  "caveats": "The article says 'Friday'; July 4 is inferred from the publication date. Species not identified.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "ABC7 New York",
+      "title": "Multiple shark sightings reported off Rockaway Beach prompting temporary closure",
+      "url": "https://abc7ny.com/post/rockaway-beach-shark-sightings-drone-video-captures-sharks-swimming-off-rockaways/16955782/",
+      "publishedOn": "2025-07-05",
+      "type": "news",
+      "access": "open"
+    },
+    {
+      "publisher": "Gothamist",
+      "title": "Shark sightings prompt Rockaway beach closures 4 days in a row",
+      "url": "https://gothamist.com/news/shark-sightings-prompt-rockaway-beach-closures-at-3-days-in-a-row",
+      "publishedOn": null,
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

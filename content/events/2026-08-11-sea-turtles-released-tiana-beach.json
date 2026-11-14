@@ -1,0 +1,43 @@
+{
+  "title": "Cold-stunned sea turtles released at Tiana Beach after rehab",
+  "summary": "On Aug 11, 2026, the New York Marine Rescue Center released six sea turtles at Tiana Beach in Hampton Bays. All had been rescued cold-stunned on Long Island the previous winter, including a green turtle found near Greenport on Nov 18, 2025. Three were fitted with satellite tags in partnership with the DEC. The center had returned 23 turtles to the wild that season, with 17 still in care.",
+  "kind": "rescue",
+  "animals": [
+    {
+      "group": "turtle",
+      "species": null,
+      "count": 6,
+      "countNote": "released; one was a green sea turtle, other species not stated. 23 released this season, 17 still in care"
+    }
+  ],
+  "occurred": {
+    "start": "2026-08-11",
+    "end": null,
+    "precision": "day"
+  },
+  "area": "li-south-shore",
+  "place": {
+    "precision": "named-place",
+    "label": "Tiana Beach, Hampton Bays",
+    "point": [
+      40.8337,
+      -72.5155
+    ]
+  },
+  "evidence": "official-notice",
+  "basis": "New York Marine Rescue Center release, satellite tags with NYS DEC.",
+  "certainty": "confirmed",
+  "caveats": "The article was published before the 6 p.m. release, so it describes the release as planned. Species of most of the turtles were not stated.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "Riverhead News-Review",
+      "title": "Six cold-stunned turtles to return to ocean following Riverhead rehab stint",
+      "url": "https://riverheadnewsreview.timesreview.com/2026/08/136713/six-cold-stunned-turtles-to-return-to-ocean-following-riverhead-rehab-stint/",
+      "publishedOn": "2026-08-11",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

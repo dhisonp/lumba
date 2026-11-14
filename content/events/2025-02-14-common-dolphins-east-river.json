@@ -1,0 +1,51 @@
+{
+  "title": "Pair of common dolphins in the East River near 96th Street",
+  "summary": "Around Valentine's Day 2025, two common dolphins, a species usually found far offshore, were seen in the East River between Manhattan and Mill Rock near 96th Street. Gotham Whale's Chris St. Lawrence confirmed the species and photographed them after passersby reported animals jumping near the FDR Drive.",
+  "kind": "sighting",
+  "animals": [
+    {
+      "group": "dolphin",
+      "species": "Common dolphin",
+      "count": 2,
+      "countNote": null
+    }
+  ],
+  "occurred": {
+    "start": "2025-02-14",
+    "end": "2025-02-15",
+    "precision": "day"
+  },
+  "area": "harbor",
+  "place": {
+    "precision": "named-place",
+    "label": "East River near 96th Street, between Manhattan and Mill Rock",
+    "point": [
+      40.781,
+      -73.94
+    ]
+  },
+  "evidence": "photo-video",
+  "basis": "Photos and video by Chris St. Lawrence (Gotham Whale).",
+  "certainty": "confirmed",
+  "caveats": "Search snippets say the pair was later reported swimming south past 78th Street, but I did not verify this on a fetched page.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "East Side Feed",
+      "title": "Two Dolphins Spotted in East River Near 96th Street",
+      "url": "https://eastsidefeed.com/odds-and-ends/two-dolphins-spotted-in-east-river-near-96th-street/",
+      "publishedOn": "2025-02-17",
+      "type": "news",
+      "access": "open"
+    },
+    {
+      "publisher": "Roosevelt Islander",
+      "title": "Wow, couple of dolphins spotted in East River",
+      "url": "https://rooseveltislander.com/2025/02/16/wow-couple-of-dolphins-spotted-in-east-html/",
+      "publishedOn": "2025-02-16",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

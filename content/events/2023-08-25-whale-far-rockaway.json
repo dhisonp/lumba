@@ -1,0 +1,43 @@
+{
+  "title": "Dead whale washes ashore near Beach 9th Street, Far Rockaway",
+  "summary": "A whale carcass roughly 25 to 30 feet long was found on the shore near Beach 9th Street in Rockaway on an August evening in 2023. The cause of death was under investigation.",
+  "kind": "stranding",
+  "animals": [
+    {
+      "group": "whale",
+      "species": "Whale, reportedly humpback",
+      "count": 1,
+      "countNote": "~25-30 ft"
+    }
+  ],
+  "occurred": {
+    "start": "2023-08-25",
+    "end": null,
+    "precision": "day"
+  },
+  "area": "rockaway-jamaica-bay",
+  "place": {
+    "precision": "named-place",
+    "label": "Near Beach 9th Street, Far Rockaway, Queens",
+    "point": [
+      40.596,
+      -73.745
+    ]
+  },
+  "evidence": "news-report",
+  "basis": "Local TV report.",
+  "certainty": "reported",
+  "caveats": "Species not stated on the fetched page; search snippets (Queens Post) describe it as a humpback at Beach 13th St, so the exact street differs between outlets.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "WABC-TV (ABC7 New York)",
+      "title": "Dead whale washes ashore near Rockaway Beach",
+      "url": "https://abc7ny.com/dead-whale-carcass-rockaway-beach-queens/13701806",
+      "publishedOn": "2023-08-26",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Right whale detections trigger voluntary slow zone south of Long Island",
+  "summary": "After an acoustic array detected North Atlantic right whales on Nov. 20, 2021, federal officials asked vessels to avoid or slow down in a zone south of Long Island and east of New Jersey. The request was voluntary.",
+  "kind": "acoustic",
+  "animals": [
+    {
+      "group": "whale",
+      "species": "North Atlantic right whale",
+      "count": null,
+      "countNote": "Acoustic detection; number of whales not stated"
+    }
+  ],
+  "occurred": {
+    "start": "2021-11-20",
+    "end": null,
+    "precision": "day"
+  },
+  "area": "ny-bight",
+  "place": {
+    "precision": "area",
+    "label": "Waters south of Long Island and east of New Jersey"
+  },
+  "evidence": "acoustic-detection",
+  "basis": "AP report on NOAA voluntary slow zone.",
+  "certainty": "confirmed",
+  "caveats": "Zone end date given only as 'Sunday' in the article.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "WSHU (AP)",
+      "title": "Feds ask ships to slow down to protect rare whales near NYC this week",
+      "url": "https://www.wshu.org/long-island-news/2021-11-29/feds-ask-ships-to-slow-down-to-protect-rare-whales-near-nyc-this-week",
+      "publishedOn": "2021-11-29",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

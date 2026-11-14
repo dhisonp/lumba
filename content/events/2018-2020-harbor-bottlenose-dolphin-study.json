@@ -1,0 +1,39 @@
+{
+  "title": "WCS acoustic study finds bottlenose dolphins feeding in NY Harbor spring to fall",
+  "summary": "A Wildlife Conservation Society study using underwater recorders in the NY-NJ Harbor Estuary from 2018 to 2020 found bottlenose dolphins arriving in spring and staying into autumn, feeding on most visits. Detections dropped sharply during heavy shipping periods.",
+  "kind": "research",
+  "animals": [
+    {
+      "group": "dolphin",
+      "species": "Common bottlenose dolphin",
+      "count": null,
+      "countNote": null
+    }
+  ],
+  "occurred": {
+    "start": "2018-04-01",
+    "end": "2020-10-31",
+    "precision": "month"
+  },
+  "area": "harbor",
+  "place": {
+    "precision": "area",
+    "label": "New York-New Jersey Harbor Estuary"
+  },
+  "evidence": "research-study",
+  "basis": "Peer-reviewed WCS passive acoustic study, reported by Inside Climate News.",
+  "certainty": "confirmed",
+  "caveats": "Journal name not stated in the article. Monitoring months given as April to October each year; exact deployment dates unknown.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "Inside Climate News",
+      "title": "From Spring to Fall, New York Harbor Is a Feeding Ground for Bottlenose Dolphins, a New Study Reveals",
+      "url": "https://insideclimatenews.org/news/13062022/dolphins-new-york-harbor-feeding/",
+      "publishedOn": "2022-06-13",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

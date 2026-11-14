@@ -1,0 +1,39 @@
+{
+  "title": "Gotham Whale reports 272 whale sightings in NYC waters for 2018",
+  "summary": "Gotham Whale said it recorded 272 whale sightings around New York City in 2018, nearly all humpbacks, up from single digits when its tracking began. Its founder credited cleaner water and environmental policy for the rebound.",
+  "kind": "research",
+  "animals": [
+    {
+      "group": "whale",
+      "species": "Humpback whale (mostly)",
+      "count": null,
+      "countNote": "272 whale sightings in 2018 (sightings, not individual whales)"
+    }
+  ],
+  "occurred": {
+    "start": "2018-01-01",
+    "end": "2018-12-31",
+    "precision": "year"
+  },
+  "area": "ny-bight",
+  "place": {
+    "precision": "area",
+    "label": "New York City waters (Gotham Whale survey area)"
+  },
+  "evidence": "research-study",
+  "basis": "Gotham Whale annual tally reported by Patch.",
+  "certainty": "reported",
+  "caveats": "Baseline year differs across outlets (2010 per Patch vs 2011 elsewhere).",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "Patch",
+      "title": "Whales Seen By The Hundreds Off NYC Shores, Drawn By Cleaner Waters",
+      "url": "https://patch.com/new-york/new-york-city/whales-seen-hundreds-nyc-shores-drawn-cleaner-waters",
+      "publishedOn": "2019-05-26",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

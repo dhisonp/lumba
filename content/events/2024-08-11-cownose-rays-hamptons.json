@@ -1,0 +1,39 @@
+{
+  "title": "Drone video captures a fever of cownose rays off the Hamptons",
+  "summary": "An East Hampton photographer filmed a large school of cownose rays moving in formation in the Atlantic off the Hamptons and shared the drone footage online. The rays travel in summer groups that can number in the hundreds or thousands.",
+  "kind": "sighting",
+  "animals": [
+    {
+      "group": "ray",
+      "species": "Cownose ray",
+      "count": null,
+      "countNote": "Large school; no count given"
+    }
+  ],
+  "occurred": {
+    "start": "2024-08-11",
+    "end": null,
+    "precision": "day"
+  },
+  "area": "li-south-shore",
+  "place": {
+    "precision": "area",
+    "label": "Atlantic Ocean off the Hamptons (East Hampton area), Long Island south shore"
+  },
+  "evidence": "photo-video",
+  "basis": "Photographer's drone footage reported by a local outlet.",
+  "certainty": "reported",
+  "caveats": "Date inferred from 'Sunday' in an Aug 14, 2024 article. Exact beach not named.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "Greater Long Island",
+      "title": "Watch: Drone captures stunning cownose ray migration along Long Island",
+      "url": "https://greaterlongisland.com/watch-drone-captures-stunning-cownose-ray-migration-along-long-island/",
+      "publishedOn": "2024-08-14",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

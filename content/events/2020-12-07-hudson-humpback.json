@@ -1,0 +1,55 @@
+{
+  "title": "Humpback whale swims the Hudson from Midtown to the Statue of Liberty",
+  "summary": "A humpback whale was seen spouting in the Hudson River off Pier 84 in Midtown and was reported again over the following days, including near the Statue of Liberty and off the Upper West Side. Gotham Whale urged boaters on the Hudson to slow down.",
+  "kind": "sighting",
+  "animals": [
+    {
+      "group": "whale",
+      "species": "Humpback whale",
+      "count": 1,
+      "countNote": null
+    }
+  ],
+  "occurred": {
+    "start": "2020-12-07",
+    "end": "2020-12-09",
+    "precision": "day"
+  },
+  "area": "hudson-west-side",
+  "place": {
+    "precision": "area",
+    "label": "Hudson River off Pier 84 (Hell's Kitchen), near 72nd St, and near Liberty Island"
+  },
+  "evidence": "photo-video",
+  "basis": "Public photos/video reported by local TV and blogs; Gotham Whale social posts.",
+  "certainty": "confirmed",
+  "caveats": "Some coverage (search snippets) says Gotham Whale identified it as catalog No. 89 (NYC0089); not confirmed on a fetched page. The 72nd St sighting date (Dec 9) comes from a search snippet.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "WABC-TV (ABC7 New York)",
+      "title": "Humpback whale spotted spouting off in the Hudson River in Manhattan",
+      "url": "https://abc7ny.com/post/humpback-whale-hudson-river-new-york-city-in/8612878/",
+      "publishedOn": "2020-12-08",
+      "type": "news",
+      "access": "open"
+    },
+    {
+      "publisher": "West Side Rag",
+      "title": "Humpback Whale Spotted in the Hudson",
+      "url": "https://www.westsiderag.com/2020/12/09/humpback-whale-spotted-in-the-hudson",
+      "publishedOn": "2020-12-09",
+      "type": "news",
+      "access": "open"
+    },
+    {
+      "publisher": "Conserve Wildlife Foundation of New Jersey",
+      "title": "Humpback Whale Spotted Last Week in Hudson River",
+      "url": "https://conservewildlifenj.org/2020/12/14/humpback-whale-spotted-last-week-in-hudson-river/",
+      "publishedOn": "2020-12-14",
+      "type": "organization",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

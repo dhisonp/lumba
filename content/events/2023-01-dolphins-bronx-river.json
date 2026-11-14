@@ -1,0 +1,51 @@
+{
+  "title": "Two dolphins seen in the Bronx River near Starlight Park",
+  "summary": "NYC Parks reported a pair of dolphins in the Bronx River near Starlight Park in Soundview, calling it evidence that decades of river restoration are working. Officials said they likely followed fish into the river.",
+  "kind": "sighting",
+  "animals": [
+    {
+      "group": "dolphin",
+      "species": "Bottlenose dolphin",
+      "count": 2,
+      "countNote": "'At least two' per CBS"
+    }
+  ],
+  "occurred": {
+    "start": "2023-01-15",
+    "end": "2023-01-19",
+    "precision": "day"
+  },
+  "area": "harbor",
+  "place": {
+    "precision": "named-place",
+    "label": "Bronx River near Starlight Park, Soundview, the Bronx",
+    "point": [
+      40.834,
+      -73.88
+    ]
+  },
+  "evidence": "official-notice",
+  "basis": "NYC Parks statement reported by local news.",
+  "certainty": "confirmed",
+  "caveats": "Exact sighting day not stated ('this week' in an article updated Jan 19, 2023); occurredStart/End bracket that week. Bronx River mouth sits between the East River and western LI Sound; 'harbor' tag is approximate.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "CBS New York",
+      "title": "See it: Dolphins spotted swimming in Bronx River",
+      "url": "https://cbsnews.com/newyork/news/dolphins-bronx-river",
+      "publishedOn": "2023-01-19",
+      "type": "news",
+      "access": "open"
+    },
+    {
+      "publisher": "New York Botanical Garden (Plant Talk)",
+      "title": "Dolphins Spotted in the Bronx River for the First Time in Over Five Years",
+      "url": "https://www.nybg.org/planttalk/dolphins-spotted-in-the-bronx-river-for-the-first-time-in-over-five-years/",
+      "publishedOn": "2023-01-26",
+      "type": "organization",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

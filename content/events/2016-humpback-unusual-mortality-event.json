@@ -1,0 +1,39 @@
+{
+  "title": "NOAA's Atlantic humpback whale Unusual Mortality Event (2016 onward)",
+  "summary": "NOAA has tracked elevated humpback deaths from Maine to Florida since January 2016, declaring an Unusual Mortality Event in April 2017; the NY/NJ strandings of 2016-2024 fall within it. About 45% of examined whales showed evidence of vessel strike or entanglement.",
+  "kind": "conservation",
+  "animals": [
+    {
+      "group": "whale",
+      "species": "Humpback whale",
+      "count": null,
+      "countNote": "NOAA page (2026) lists 274 total; ~50 in New York and ~38 in New Jersey including offshore, summed from its table"
+    }
+  ],
+  "occurred": {
+    "start": "2016-01-01",
+    "end": null,
+    "precision": "month"
+  },
+  "area": "ny-bight",
+  "place": {
+    "precision": "area",
+    "label": "U.S. Atlantic coast, including New York and New Jersey"
+  },
+  "evidence": "official-notice",
+  "basis": "NOAA Fisheries UME page.",
+  "certainty": "confirmed",
+  "caveats": "Counts on the NOAA page are current as of 2026 and extend beyond the 2016-2024 window; NY/NJ totals were summed from state-water and offshore rows.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "NOAA Fisheries",
+      "title": "2016-2026 Humpback Whale Unusual Mortality Event Along the Atlantic Coast",
+      "url": "https://www.fisheries.noaa.gov/national/marine-life-distress/2016-2026-humpback-whale-unusual-mortality-event-along-atlantic-coast",
+      "publishedOn": null,
+      "type": "official",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

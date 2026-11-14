@@ -1,0 +1,368 @@
+[
+  {
+    "id": "hudson-west-side",
+    "name": "Hudson River & West Side",
+    "shortName": "Hudson",
+    "description": "The Hudson from the Battery past the George Washington Bridge, along Hudson River Park, Riverside Park and the Jersey waterfront opposite.",
+    "center": [
+      40.78,
+      -74.0
+    ],
+    "bounds": [
+      [
+        40.7,
+        -74.06,
+        41.1,
+        -73.91
+      ]
+    ],
+    "seasonal": [
+      {
+        "groups": [
+          "whale"
+        ],
+        "text": "Humpbacks have entered the Hudson only occasionally. The visits in this archive were in Nov 2016, Dec 2020 and Nov 2026 — all late fall, when coverage linked them to schools of menhaden.",
+        "sources": [
+          {
+            "publisher": "West Side Rag",
+            "title": "Humpback Whale Spotted in the Hudson River",
+            "url": "https://www.westsiderag.com/2016/11/19/humpback-whale-spotted-in-the-hudson-river",
+            "publishedOn": "2016-11-19",
+            "type": "news",
+            "access": "open"
+          },
+          {
+            "publisher": "WABC-TV (ABC7 New York)",
+            "title": "Humpback whale spotted spouting off in the Hudson River in Manhattan",
+            "url": "https://abc7ny.com/post/humpback-whale-hudson-river-new-york-city-in/8612878/",
+            "publishedOn": "2020-12-08",
+            "type": "news",
+            "access": "open"
+          },
+          {
+            "publisher": "FOX Weather",
+            "title": "See it: Juvenile humpback whale spotted swimming through murky waters of New York Harbor",
+            "url": "https://www.foxweather.com/earth-space/humpback-whale-seen-new-york-harbor",
+            "publishedOn": "2026-11-13",
+            "type": "news",
+            "access": "open"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rockaway-jamaica-bay",
+    "name": "Rockaway & Jamaica Bay",
+    "shortName": "Rockaway",
+    "description": "The Rockaway peninsula's ocean beaches from Breezy Point to Far Rockaway, and Jamaica Bay behind them.",
+    "center": [
+      40.585,
+      -73.83
+    ],
+    "bounds": [
+      [
+        40.53,
+        -73.96,
+        40.67,
+        -73.73
+      ]
+    ],
+    "seasonal": [
+      {
+        "groups": [
+          "whale"
+        ],
+        "text": "Humpbacks feed in the waters off NYC's ocean beaches. A Rutgers-led study found most return visitors stay about five weeks on average, and Gotham Whale now documents roughly 80–100 individual humpbacks a year.",
+        "sources": [
+          {
+            "publisher": "Rutgers University",
+            "title": "Humpback Whales That Visit New York, New Jersey Stay Longer and Visit Again",
+            "url": "https://www.rutgers.edu/index%2Ephp/news/humpback-whales-visit-new-york-new-jersey-stay-longer-and-visit-again",
+            "publishedOn": "2022-07-14",
+            "type": "organization",
+            "access": "open"
+          },
+          {
+            "publisher": "ABC7 New York",
+            "title": "500th humpback whale logged in NYC waters near Brooklyn Bridge",
+            "url": "https://abc7ny.com/post/nyc-whale-spotting-500th-humpback-spotted-waters-around-new-york-city/19625056/",
+            "publishedOn": "2026-08-05",
+            "type": "news",
+            "access": "open"
+          }
+        ]
+      },
+      {
+        "groups": [
+          "shark"
+        ],
+        "text": "In summer, NYPD drones patrol Rockaway and shark sightings regularly close stretches of beach for an hour or more. More drones finding sharks does not necessarily mean more sharks.",
+        "sources": [
+          {
+            "publisher": "DroneXL",
+            "title": "NYPD drones, seven sharks, Rockaway Beach closures",
+            "url": "https://dronexl.co/2026/07/31/nypd-drones-seven-sharks-rockaway-beach-closures/",
+            "publishedOn": "2026-07-31",
+            "type": "news",
+            "access": "open"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "harbor",
+    "name": "New York Harbor & East River",
+    "shortName": "Harbor",
+    "description": "Upper and Lower New York Bay, the East River and Harlem River, Staten Island, Coney Island, Newark and Raritan bays, and Sandy Hook.",
+    "center": [
+      40.63,
+      -74.04
+    ],
+    "bounds": [
+      [
+        40.42,
+        -74.3,
+        40.78,
+        -73.8
+      ],
+      [
+        40.78,
+        -73.95,
+        40.88,
+        -73.8
+      ]
+    ],
+    "seasonal": [
+      {
+        "groups": [
+          "dolphin"
+        ],
+        "text": "Underwater recorders placed by WCS from 2018 to 2020 picked up bottlenose dolphins in the harbor estuary from spring into fall, usually feeding.",
+        "sources": [
+          {
+            "publisher": "Inside Climate News",
+            "title": "From Spring to Fall, New York Harbor Is a Feeding Ground for Bottlenose Dolphins",
+            "url": "https://insideclimatenews.org/news/13062022/dolphins-new-york-harbor-feeding/",
+            "publishedOn": "2022-06-13",
+            "type": "news",
+            "access": "open"
+          }
+        ]
+      },
+      {
+        "groups": [
+          "porpoise"
+        ],
+        "text": "Harbor porpoises are present at low levels year-round, peaking February to June, according to the same WCS acoustic work.",
+        "sources": [
+          {
+            "publisher": "Wildlife Conservation Society",
+            "title": "Small, Shy Porpoise Is a Frequent Visitor to the Busy New York Harbor",
+            "url": "https://newsroom.wcs.org/News-Releases/articleType/ArticleView/articleId/19368/Small-Shy-Porpoise-Is-a-Frequent-Visitor-to-the-Busy-New-York-Harbor.aspx",
+            "publishedOn": "2023-07-20",
+            "type": "organization",
+            "access": "open"
+          }
+        ]
+      },
+      {
+        "groups": [
+          "seal"
+        ],
+        "text": "Harbor and gray seals visit local waters and beaches in the cold months and move north as the water warms.",
+        "sources": [
+          {
+            "publisher": "News 12 Brooklyn",
+            "title": "Experts weigh in on seal season in Coney Island",
+            "url": "https://brooklyn.news12.com/2025/03/26/experts-weigh-in-on-seal-season-in-coney-island/4xxcmroMJ8nE06ZRQNLJJ",
+            "publishedOn": "2025-03-25",
+            "type": "news",
+            "access": "open"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "li-sound",
+    "name": "Long Island Sound",
+    "shortName": "LI Sound",
+    "description": "From the Throgs Neck and City Island east along the North Shore and Connecticut coast to the Peconic and Montauk waters.",
+    "center": [
+      41.0,
+      -73.2
+    ],
+    "bounds": [
+      [
+        40.78,
+        -73.8,
+        41.35,
+        -72.6
+      ],
+      [
+        40.98,
+        -72.6,
+        41.35,
+        -72.05
+      ],
+      [
+        41.06,
+        -72.05,
+        41.35,
+        -71.85
+      ]
+    ],
+    "seasonal": [
+      {
+        "groups": [
+          "turtle"
+        ],
+        "text": "From November into December, cold snaps stun sea turtles — mostly Kemp's ridleys — on north-facing Long Island beaches. Trained volunteers patrol for them.",
+        "sources": [
+          {
+            "publisher": "New York Marine Rescue Center",
+            "title": "Cold Stunning",
+            "url": "https://nymarinerescue.org/our-animals/cold-stunning/",
+            "publishedOn": null,
+            "type": "organization",
+            "access": "open"
+          }
+        ]
+      },
+      {
+        "groups": [
+          "dolphin"
+        ],
+        "text": "Bottlenose dolphins are reported in the western Sound more often than before, though they remain more common off the South Shore.",
+        "sources": [
+          {
+            "publisher": "Connecticut Public / WSHU",
+            "title": "Dolphin sightings off the Fairfield coast signal restoration progress, changing climate, experts say",
+            "url": "https://www.ctpublic.org/news/2025-09-26/dolphin-sightings-off-the-fairfield-coast-signal-restoration-progress-changing-climate-experts-say",
+            "publishedOn": "2025-09-26",
+            "type": "news",
+            "access": "open"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "li-south-shore",
+    "name": "Long Island South Shore",
+    "shortName": "South Shore",
+    "description": "Ocean beaches from Long Beach and Jones Beach along Fire Island to the Hamptons and Montauk Point.",
+    "center": [
+      40.66,
+      -73.0
+    ],
+    "bounds": [
+      [
+        40.5,
+        -73.73,
+        40.78,
+        -72.6
+      ],
+      [
+        40.5,
+        -72.6,
+        40.98,
+        -72.05
+      ],
+      [
+        40.5,
+        -72.05,
+        41.06,
+        -71.85
+      ]
+    ],
+    "seasonal": [
+      {
+        "groups": [
+          "shark"
+        ],
+        "text": "Summer bites at South Shore beaches have most often been attributed to juvenile sand tiger sharks; state parks pause swimming after confirmed sightings.",
+        "sources": [
+          {
+            "publisher": "ABC7 New York",
+            "title": "Woman 'most likely' bitten by juvenile sand tiger shark at Jones Beach",
+            "url": "https://abc7ny.com/post/woman-most-bitten-juvenile-sand-tiger-shark-jones-beach-nassau-county-officials-say/16864569/",
+            "publishedOn": null,
+            "type": "news",
+            "access": "open"
+          }
+        ]
+      },
+      {
+        "groups": [
+          "ray"
+        ],
+        "text": "Cownose rays travel along the coast in large summer schools.",
+        "sources": [
+          {
+            "publisher": "Greater Long Island",
+            "title": "Watch: Drone captures stunning cownose ray migration along Long Island",
+            "url": "https://greaterlongisland.com/watch-drone-captures-stunning-cownose-ray-migration-along-long-island/",
+            "publishedOn": "2024-08-14",
+            "type": "news",
+            "access": "open"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ny-bight",
+    "name": "Offshore — New York Bight",
+    "shortName": "Offshore",
+    "description": "Open ocean south of Long Island and east of New Jersey, out to the shelf edge. Not visible from shore; reports here come from boats, aircraft and listening buoys.",
+    "center": [
+      40.25,
+      -73.0
+    ],
+    "bounds": [
+      [
+        39.8,
+        -74.3,
+        40.5,
+        -71.85
+      ]
+    ],
+    "seasonal": [
+      {
+        "groups": [
+          "whale"
+        ],
+        "text": "About 95% of sei whale calls recorded in the Bight came between March and May, from 2017 to 2020 recordings analyzed by WCS and WHOI.",
+        "sources": [
+          {
+            "publisher": "Oceanographic Magazine",
+            "title": "Sei whales are sharing their spring habitat with USA's busiest port",
+            "url": "https://oceanographicmagazine.com/news/sei-whales-are-sharing-their-spring-habitat-with-usas-busiest-port/",
+            "publishedOn": null,
+            "type": "news",
+            "access": "open"
+          }
+        ]
+      },
+      {
+        "groups": [
+          "whale"
+        ],
+        "text": "Endangered North Atlantic right whales gather in the offshore canyons; at least 82 were counted there in late summer 2024.",
+        "sources": [
+          {
+            "publisher": "CBS News",
+            "title": "Unusual sighting of endangered right whales off New York has scientists stunned",
+            "url": "https://www.cbsnews.com/news/right-whales-long-island-new-york",
+            "publishedOn": "2024-09-24",
+            "type": "news",
+            "access": "open"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "title": "Young sperm whale strands and dies on Rockaway Beach",
+  "summary": "Workers building a seawall found a young female sperm whale alive and struggling on the shore; surfers and workers tried to push it back to sea but it died that morning. AMSEAS collected data and planned a necropsy; it was one of three sperm whale strandings in New York that autumn.",
+  "kind": "stranding",
+  "animals": [
+    {
+      "group": "whale",
+      "species": "Sperm whale",
+      "count": 1,
+      "countNote": "Female, ~32 ft per NOAA (some reports say 30 ft)"
+    }
+  ],
+  "occurred": {
+    "start": "2022-12-13",
+    "end": null,
+    "precision": "day"
+  },
+  "area": "rockaway-jamaica-bay",
+  "place": {
+    "precision": "named-place",
+    "label": "Rockaway Beach near Beach 73rd Street (Arverne), Queens",
+    "point": [
+      40.5899,
+      -73.7963
+    ]
+  },
+  "evidence": "stranding-response",
+  "basis": "Local news citing NOAA, NYC Parks and AMSEAS.",
+  "certainty": "confirmed",
+  "caveats": "Cause of death not reported in sources reviewed.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "QNS",
+      "title": "Beached whale dies at Rockaway Beach after attempted rescue",
+      "url": "https://qns.com/2022/12/beached-whale-dies-at-rockaway-beach-after-attempted-rescue",
+      "publishedOn": "2022-12-13",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Whale spotted in the East River under the Williamsburg Bridge",
+  "summary": "A whale was seen spouting in the East River near the Williamsburg Bridge at sunset, with reports also placing it near the Brooklyn Bridge. The Coast Guard confirmed the sighting but could not say whether it was a humpback or a right whale; Gotham Whale said it was unclear if it stayed.",
+  "kind": "sighting",
+  "animals": [
+    {
+      "group": "whale",
+      "species": "Whale, possibly humpback (species unconfirmed)",
+      "count": 1,
+      "countNote": "Species unconfirmed by Coast Guard"
+    }
+  ],
+  "occurred": {
+    "start": "2024-11-25",
+    "end": null,
+    "precision": "day"
+  },
+  "area": "harbor",
+  "place": {
+    "precision": "named-place",
+    "label": "East River near the Williamsburg Bridge (also reported near the Brooklyn Bridge)",
+    "point": [
+      40.713,
+      -73.972
+    ]
+  },
+  "evidence": "photo-video",
+  "basis": "Public video; Coast Guard confirmation reported by Gothamist and Fox News.",
+  "certainty": "reported",
+  "caveats": "Date inferred from 'Monday' in a Nov 26, 2024 article. Search snippets say it was the first East River humpback since 2022 and an iNaturalist photo suggested humpback; not verified on a fetched page.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "Fox News",
+      "title": "New York City residents shocked by unusual whale sighting in East River",
+      "url": "https://www.foxnews.com/lifestyle/whale-caught-camera-surprising-new-york-city-residents-swim-brooklyn",
+      "publishedOn": "2024-11-26",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

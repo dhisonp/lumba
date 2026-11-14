@@ -1,0 +1,39 @@
+{
+  "title": "Dead humpback washes ashore at Sandy Hook",
+  "summary": "A humpback about 30 feet long washed up on a Sandy Hook beach just after 8 a.m. on April 1, 2026, according to the Marine Mammal Stranding Center. No cause of death was reported.",
+  "kind": "stranding",
+  "animals": [
+    {
+      "group": "whale",
+      "species": "Humpback whale",
+      "count": 1,
+      "countNote": "about 30 feet"
+    }
+  ],
+  "occurred": {
+    "start": "2026-04-01",
+    "end": null,
+    "precision": "day"
+  },
+  "area": "harbor",
+  "place": {
+    "precision": "area",
+    "label": "Sandy Hook, New Jersey"
+  },
+  "evidence": "stranding-response",
+  "basis": "Marine Mammal Stranding Center report.",
+  "certainty": "confirmed",
+  "caveats": "No exact beach within Sandy Hook was given. Cause of death and necropsy are not reported.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "ABC7 New York",
+      "title": "Dead whale washes ashore at Jersey Shore beach",
+      "url": "https://abc7ny.com/post/dead-whale-washes-ashore-jersey-shore-beach-sandy-hook-nj/18823625/",
+      "publishedOn": "2026-04-01",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

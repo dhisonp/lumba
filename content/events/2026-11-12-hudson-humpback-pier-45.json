@@ -1,0 +1,83 @@
+{
+  "title": "Young humpback whale swims up the Hudson past Pier 45",
+  "summary": "A humpback whale, probably a juvenile, was filmed in the Hudson River off Lower Manhattan on Thursday, Nov 12, 2026, and was reported heading north from Pier 45 in the West Village. Gotham Whale says it is very likely the same whale seen near the St. George ferry terminal the day before, and that it was probably following Atlantic menhaden. Gotham Whale urged boaters to slow down and stay at least 100 feet away.",
+  "kind": "sighting",
+  "animals": [
+    {
+      "group": "whale",
+      "species": "Humpback whale",
+      "count": 1,
+      "countNote": "Gotham Whale suspects a juvenile. It has not been matched to a catalog individual; that needs clear fluke or dorsal-fin photos."
+    }
+  ],
+  "occurred": {
+    "start": "2026-11-12",
+    "end": null,
+    "precision": "day"
+  },
+  "area": "hudson-west-side",
+  "place": {
+    "precision": "named-place",
+    "label": "Hudson River off Pier 45, West Village (reported heading north)",
+    "point": [
+      40.7331,
+      -74.0113
+    ]
+  },
+  "evidence": "photo-video",
+  "basis": "Public video and location reports, confirmed by Gotham Whale (Chris St. Lawrence); photo by Carl Wagner / Gotham Whale.",
+  "certainty": "confirmed",
+  "caveats": "No source gives a time of day. Hell Gate says the whale appeared 'Thursday morning', but its photo caption dates a sighting to Nov 11. Nobody has reported where the whale went after Pier 45. The Gotham Whale X post and the NYT article could not be accessed. Gotham Whale has not confirmed that the Nov 11 and Nov 12 whales are the same animal, only that they 'very likely' are.",
+  "story": "humpback-harbor-hudson-2026-11",
+  "sources": [
+    {
+      "publisher": "FOX Weather",
+      "title": "See it: Juvenile humpback whale spotted swimming through murky waters of the New York Harbor",
+      "url": "https://www.foxweather.com/earth-space/humpback-whale-seen-new-york-harbor",
+      "publishedOn": "2026-11-13",
+      "type": "news",
+      "access": "open"
+    },
+    {
+      "publisher": "New York Post (via Yahoo News)",
+      "title": "Humpback whale spotted in NYC waters as experts issue warning to boaters",
+      "url": "https://www.yahoo.com/news/science/articles/humpback-whale-spotted-nyc-waters-221004952.html",
+      "publishedOn": "2026-11-12",
+      "type": "news",
+      "access": "open"
+    },
+    {
+      "publisher": "Hell Gate",
+      "title": "All Up in My Krill",
+      "url": "https://hellgatenyc.com/humpback-whale-hudson-river/",
+      "publishedOn": "2026-11-13",
+      "type": "news",
+      "access": "open"
+    },
+    {
+      "publisher": "Manhattan Bird Alert (X)",
+      "title": "A humpback whale is reported swimming north in the Hudson River from Pier 45 in the West Village now, relayed by @chrisstIawrence.",
+      "url": "https://x.com/BirdCentralPark/status/2120942407122330069",
+      "publishedOn": "2026-11-12",
+      "type": "social",
+      "access": "login-required"
+    },
+    {
+      "publisher": "Gotham Whale (X)",
+      "title": "Gotham Whale post",
+      "url": "https://x.com/gothamwhale/status/2120943851649352001",
+      "publishedOn": null,
+      "type": "social",
+      "access": "login-required"
+    },
+    {
+      "publisher": "The New York Times",
+      "title": "humpback-whale-hudson-river-nyc",
+      "url": "https://www.nytimes.com/2026/11/12/nyregion/humpback-whale-hudson-river-nyc.html",
+      "publishedOn": "2026-11-12",
+      "type": "news",
+      "access": "paywalled"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

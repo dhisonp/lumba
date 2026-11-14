@@ -1,0 +1,39 @@
+{
+  "title": "Ship-struck whale carcass surfaces in Newark Bay and the Hudson off Jersey City",
+  "summary": "A roughly 30-foot dead whale was seen caught under a cargo ship's bow in Newark Bay and later surfaced in the Hudson River off Jersey City. A pilot-boat operator said the ship appeared to have hit it; a Marine Mammal Stranding Center official thought it was not a humpback and possibly a fin whale.",
+  "kind": "stranding",
+  "animals": [
+    {
+      "group": "whale",
+      "species": "Whale, possibly fin whale (unconfirmed)",
+      "count": 1,
+      "countNote": "Species not confirmed from aerial footage"
+    }
+  ],
+  "occurred": {
+    "start": "2016-07-27",
+    "end": null,
+    "precision": "day"
+  },
+  "area": "harbor",
+  "place": {
+    "precision": "area",
+    "label": "Newark Bay, then Hudson River off Jersey City, NJ"
+  },
+  "evidence": "news-report",
+  "basis": "Local TV news report quoting Marine Mammal Stranding Center and a pilot-boat operator.",
+  "certainty": "reported",
+  "caveats": "Species unconfirmed (URL slug says humpback but the stranding center said it was not one). Exact date of the strike not given.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "NBC New York",
+      "title": "Dead whale in Hudson River (dead-humpback-whale-hudson-river-new-jersey)",
+      "url": "https://www.nbcnewyork.com/news/local/dead-humpback-whale-hudson-river-new-jersey/2034268/",
+      "publishedOn": "2016-07-27",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Dead 50-foot fin or sei whale found floating in Newark Bay",
+  "summary": "On April 9, 2026, the Marine Mammal Stranding Center got a report of a dead whale about 50 feet long floating in Newark Bay. The Army Corps of Engineers helped secure the carcass and move it to a staging spot in New York Harbor. Stranding Center staff collected tissue samples while the Center and AMSEAS planned a necropsy.",
+  "kind": "stranding",
+  "animals": [
+    {
+      "group": "whale",
+      "species": "Fin or sei whale (species unconfirmed)",
+      "count": 1,
+      "countNote": "about 50 feet"
+    }
+  ],
+  "occurred": {
+    "start": "2026-04-09",
+    "end": "2026-04-10",
+    "precision": "day"
+  },
+  "area": "harbor",
+  "place": {
+    "precision": "area",
+    "label": "Newark Bay, NJ; moved to a staging location in New York Harbor"
+  },
+  "evidence": "stranding-response",
+  "basis": "Marine Mammal Stranding Center report; carcass secured by US Army Corps of Engineers.",
+  "certainty": "confirmed",
+  "caveats": "Species not confirmed. I found no necropsy results. The exact staging site was not named.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "News 12",
+      "title": "50-foot whale found dead in Newark Bay moved to NY Harbor as experts plan recovery and necropsy",
+      "url": "https://westchester.news12.com/2026/04/10/50-foot-whale-found-dead-in-newark-bay-moved-to-ny-harbor-as-experts-plan-recovery-and-necropsy/6qF2fRHwj7fcv7gZfERkyQ",
+      "publishedOn": "2026-04-10",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

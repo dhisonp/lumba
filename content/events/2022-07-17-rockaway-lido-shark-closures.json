@@ -1,0 +1,39 @@
+{
+  "title": "Shark sightings close parts of Rockaway, Lido and Long Beach",
+  "summary": "A shark sighting off the Rockaways led the city to close the eastern Rockaway beaches to swimming, while lifeguards at Lido Beach spotted a fin close to shore around the same time and cleared the water. Long Beach also closed temporarily.",
+  "kind": "advisory",
+  "animals": [
+    {
+      "group": "shark",
+      "species": null,
+      "count": null,
+      "countNote": "Shark estimated 5-7 ft at Lido"
+    }
+  ],
+  "occurred": {
+    "start": "2022-07-17",
+    "end": null,
+    "precision": "day"
+  },
+  "area": "rockaway-jamaica-bay",
+  "place": {
+    "precision": "area",
+    "label": "Rockaway Beach (Beach 9 to Beach 29 closed), plus Lido Beach and Long Beach"
+  },
+  "evidence": "official-notice",
+  "basis": "Local TV report citing NYC Parks and Town of Hempstead lifeguards.",
+  "certainty": "reported",
+  "caveats": "Date inferred from 'Sunday' in a Monday July 18 article. Species not identified.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "WABC-TV (ABC7 New York)",
+      "title": "Sharks spotted off Rockaway Beach and Lido Beach hours apart, beaches closed temporarily",
+      "url": "https://abc7ny.com/shark-sighting-rockaway-beach-lido-long/12057529/",
+      "publishedOn": "2022-07-18",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

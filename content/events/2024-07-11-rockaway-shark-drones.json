@@ -1,0 +1,39 @@
+{
+  "title": "NYPD drones spot sharks, closing stretches of Rockaway Beach",
+  "summary": "NYPD drones spotted sharks off Rockaway Beach, prompting police to close miles of beach to swimmers in two sections, and a later report briefly shut another stretch before being deemed unfounded. Police said drone monitoring would continue.",
+  "kind": "advisory",
+  "animals": [
+    {
+      "group": "shark",
+      "species": null,
+      "count": null,
+      "countNote": "At least two sightings; unclear if same shark"
+    }
+  ],
+  "occurred": {
+    "start": "2024-07-11",
+    "end": null,
+    "precision": "day"
+  },
+  "area": "rockaway-jamaica-bay",
+  "place": {
+    "precision": "area",
+    "label": "Rockaway Beach, Queens: Beach 86 St (closed 64-104), Beach 61 (closed 57-81), Beach 81 report"
+  },
+  "evidence": "official-notice",
+  "basis": "Local TV report citing NYPD.",
+  "certainty": "reported",
+  "caveats": "Date inferred from 'Thursday' in a July 12, 2024 article. Species unknown.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "WABC-TV (ABC7 New York)",
+      "title": "Rockaway Beach reopens to swimmers after shark sightings",
+      "url": "https://abc7ny.com/post/rockaway-beach-shark-nypd-drones-spot-animal-ocean/15051884/",
+      "publishedOn": "2024-07-12",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

@@ -1,0 +1,57 @@
+{
+  "title": "Scarred North Atlantic right whale sighted between Montauk and Block Island",
+  "summary": "On Sept 6, 2026, a whale-watch trip found a North Atlantic right whale near the Mid-Way Buoy between Montauk and Block Island. The whale had old entanglement scars. The crew kept 500 yards away and reported it to the Coast Guard and the Right Whale Consortium. The same trip saw a minke, a humpback identified as the 2020 calf of 'Milkweed', and 10 to 30 Tamanend's bottlenose dolphins.",
+  "kind": "sighting",
+  "animals": [
+    {
+      "group": "whale",
+      "species": "North Atlantic right whale",
+      "count": 1,
+      "countNote": "entanglement scars"
+    },
+    {
+      "group": "whale",
+      "species": "Minke whale",
+      "count": 1,
+      "countNote": null
+    },
+    {
+      "group": "whale",
+      "species": "Humpback whale",
+      "count": 1,
+      "countNote": "2020 calf of Milkweed"
+    },
+    {
+      "group": "dolphin",
+      "species": "Tamanend's bottlenose dolphin",
+      "count": null,
+      "countNote": "10-30, near shore"
+    }
+  ],
+  "occurred": {
+    "start": "2026-09-06",
+    "end": null,
+    "precision": "day"
+  },
+  "area": "li-south-shore",
+  "place": {
+    "precision": "area",
+    "label": "near the Mid-Way Buoy between Montauk and Block Island"
+  },
+  "evidence": "visual-report",
+  "basis": "Viking Fleet whale-watch trip report; reported to USCG and NARW Consortium.",
+  "certainty": "reported",
+  "caveats": "The source is the charter operator's own trip report. I did not confirm a NOAA slow zone tied to this sighting. The location is at the eastern edge of the scope, at the mouth of Block Island Sound.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "Viking Fleet",
+      "title": "Sun Sept 6 Whale Watching",
+      "url": "https://fishingreports.vikingfleet.com/2026/09/09/sun-sept-6-whale-watching/",
+      "publishedOn": "2026-09-09",
+      "type": "organization",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

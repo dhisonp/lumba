@@ -1,0 +1,43 @@
+{
+  "title": "Gray seal pup rests on Coney Island beach",
+  "summary": "In March 2025 a gray seal pup was seen on the Coney Island shoreline. A New York Aquarium curator said this is normal in cold months, when gray and harbor seals visit local waters before moving north as the water warms.",
+  "kind": "sighting",
+  "animals": [
+    {
+      "group": "seal",
+      "species": "Gray seal",
+      "count": 1,
+      "countNote": "pup"
+    }
+  ],
+  "occurred": {
+    "start": "2025-03-01",
+    "end": null,
+    "precision": "month"
+  },
+  "area": "harbor",
+  "place": {
+    "precision": "named-place",
+    "label": "Coney Island beach shoreline, Brooklyn",
+    "point": [
+      40.5724,
+      -73.979
+    ]
+  },
+  "evidence": "visual-report",
+  "basis": "Beach sighting; comment from Hans Walters, New York Aquarium.",
+  "certainty": "reported",
+  "caveats": "The article gives no exact sighting date, only 'recently' before March 25, 2025, so the event may have been in late February. Area is set to harbor because Coney Island faces Lower New York Bay.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "News 12 Brooklyn",
+      "title": "Experts weigh in on seal season in Coney Island",
+      "url": "https://brooklyn.news12.com/2025/03/26/experts-weigh-in-on-seal-season-in-coney-island/4xxcmroMJ8nE06ZRQNLJJ",
+      "publishedOn": "2025-03-25",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

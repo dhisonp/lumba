@@ -1,0 +1,39 @@
+{
+  "title": "WCS and WHOI deploy real-time whale-listening buoy in the New York Bight",
+  "summary": "The WCS New York Aquarium and Woods Hole Oceanographic Institution moored an acoustic buoy between the two main shipping lanes into New York Harbor to pick up baleen whale calls in near real time. Recordings are relayed to WHOI and reviewed by a NOAA Northeast Fisheries Science Center analyst.",
+  "kind": "research",
+  "animals": [
+    {
+      "group": "whale",
+      "species": null,
+      "count": null,
+      "countNote": "Designed to detect several baleen whale species"
+    }
+  ],
+  "occurred": {
+    "start": "2016-06-23",
+    "end": null,
+    "precision": "day"
+  },
+  "area": "ny-bight",
+  "place": {
+    "precision": "area",
+    "label": "New York Bight, between shipping lanes into New York Harbor, about 22 miles south of the west end of Fire Island"
+  },
+  "evidence": "research-study",
+  "basis": "WCS press release announcing deployment.",
+  "certainty": "confirmed",
+  "caveats": "A ScienceDaily summary (seen only in search results) gives a July 23 deployment date; the WCS release says June 23.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "Wildlife Conservation Society",
+      "title": "Scientists Now Listening for Whales in New York Waters With Real-time Acoustic Buoy",
+      "url": "https://newsroom.wcs.org/News-Releases/articleType/ArticleView/articleId/9071/Scientists-Now-Listening-for-Whales-in-New-York-Waters-With-Real-time-Acoustic-Buoy.aspx",
+      "publishedOn": "2016-06-27",
+      "type": "organization",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

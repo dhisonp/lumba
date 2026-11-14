@@ -1,0 +1,47 @@
+{
+  "title": "Rockaway shark closures nearly double in 2026 season",
+  "summary": "By late July 2026, Rockaway Beach had 45 shark-related closures for the season, compared with 24 at the same point in 2025, according to Parks data reported by WABC. On July 2, Notify NYC warned of intermittent closures after several sightings that day. Experts note that more drones finding sharks does not necessarily mean there are more sharks.",
+  "kind": "advisory",
+  "animals": [
+    {
+      "group": "shark",
+      "species": null,
+      "count": null,
+      "countNote": "NYPD drones tracked 7 sharks off city beaches by late July 2026 (8 in all of 2025)"
+    }
+  ],
+  "occurred": {
+    "start": "2026-07-02",
+    "end": "2026-07-31",
+    "precision": "day"
+  },
+  "area": "rockaway-jamaica-bay",
+  "place": {
+    "precision": "area",
+    "label": "Rockaway Beach, Queens"
+  },
+  "evidence": "official-notice",
+  "basis": "NYC Parks closure data via WABC; NYPD drone program; Notify NYC alert.",
+  "certainty": "reported",
+  "caveats": "This is a secondary source summarizing WABC and CBS reports. The occurredEnd is the article date, not the end of the season.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "DroneXL",
+      "title": "NYPD drones, seven sharks, Rockaway Beach closures",
+      "url": "https://dronexl.co/2026/07/31/nypd-drones-seven-sharks-rockaway-beach-closures/",
+      "publishedOn": "2026-07-31",
+      "type": "news",
+      "access": "open"
+    },
+    {
+      "publisher": "Notify NYC (X)",
+      "title": "Notify NYC alert",
+      "url": "https://x.com/NotifyNYC/status/2072725172558221586",
+      "publishedOn": "2026-07-02",
+      "type": "official",
+      "access": "login-required"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

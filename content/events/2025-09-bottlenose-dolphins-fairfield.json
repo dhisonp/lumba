@@ -1,0 +1,39 @@
+{
+  "title": "Bottlenose dolphins seen off Fairfield in Long Island Sound",
+  "summary": "In early September 2025, sailors reported a pod of bottlenose dolphins off Fairfield, Connecticut, in western Long Island Sound, the first they had seen there in years of sailing. Researchers credited a recovering Sound and warming water, while noting that dolphins are still more common off Long Island's south shore.",
+  "kind": "sighting",
+  "animals": [
+    {
+      "group": "dolphin",
+      "species": "Bottlenose dolphin",
+      "count": null,
+      "countNote": "a pod; no number given"
+    }
+  ],
+  "occurred": {
+    "start": "2025-09-01",
+    "end": null,
+    "precision": "month"
+  },
+  "area": "li-sound",
+  "place": {
+    "precision": "area",
+    "label": "Long Island Sound off Fairfield, Connecticut"
+  },
+  "evidence": "visual-report",
+  "basis": "Sighting by boaters; species ID by Stony Brook's Lesley Thorne.",
+  "certainty": "reported",
+  "caveats": "Exact date and pod size not given.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "Connecticut Public / WSHU",
+      "title": "Dolphin sightings off the Fairfield coast signal restoration progress, changing climate, experts say",
+      "url": "https://www.ctpublic.org/news/2025-09-26/dolphin-sightings-off-the-fairfield-coast-signal-restoration-progress-changing-climate-experts-say",
+      "publishedOn": "2025-09-26",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

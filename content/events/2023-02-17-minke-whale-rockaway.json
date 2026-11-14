@@ -1,0 +1,47 @@
+{
+  "title": "Female minke whale with vessel-strike injuries found on Rockaway Beach",
+  "summary": "A 25-foot female minke whale was found on Rockaway Beach with broken bones and cuts that appeared to have occurred before death, pointing preliminarily to a ship strike. AMCS counted it as the fifth large whale stranded in New York since Dec. 1.",
+  "kind": "stranding",
+  "animals": [
+    {
+      "group": "whale",
+      "species": "Minke whale",
+      "count": 1,
+      "countNote": "Female, ~25 ft"
+    }
+  ],
+  "occurred": {
+    "start": "2023-02-17",
+    "end": null,
+    "precision": "day"
+  },
+  "area": "rockaway-jamaica-bay",
+  "place": {
+    "precision": "area",
+    "label": "Rockaway Beach, Queens"
+  },
+  "evidence": "stranding-response",
+  "basis": "Local TV citing Atlantic Marine Conservation Society.",
+  "certainty": "confirmed",
+  "caveats": "Date inferred from 'Friday' in a Feb 18 article and NY1 URL date. The NBC page's species link to the Rockaway animal was implicit; search snippets identify it as a ~25 ft female minke.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "NBC New York",
+      "title": "Whale death toll rises again; latest found on NYC beach with signs of vessel strike",
+      "url": "https://www.nbcnewyork.com/news/local/whale-death-toll-rises-again-latest-found-on-nyc-beach-with-signs-of-vessel-strike/4111469/",
+      "publishedOn": "2023-02-18",
+      "type": "news",
+      "access": "open"
+    },
+    {
+      "publisher": "NY1",
+      "title": "Dead whale Rockaway Beach",
+      "url": "https://ny1.com/nyc/queens/news/2023/02/17/dead-whale-rockaway-beach",
+      "publishedOn": "2023-02-17",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

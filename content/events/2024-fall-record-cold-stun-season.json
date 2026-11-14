@@ -1,0 +1,47 @@
+{
+  "title": "Record cold-stun sea turtle season on Long Island",
+  "summary": "In late autumn 2024 the New York Marine Rescue Center handled a historic wave of hypothermic sea turtles, mostly critically endangered Kemp's ridleys, rescuing 44 in under a week in early December. The center reports over 150 cold-stun responses that season and a record 18 strandings in one 24-hour period.",
+  "kind": "rescue",
+  "animals": [
+    {
+      "group": "turtle",
+      "species": "Kemp's ridley sea turtle (primarily)",
+      "count": null,
+      "countNote": "over 150 cold-stun responses in 2024 (NYMRC); 44 in the week to Dec 6"
+    }
+  ],
+  "occurred": {
+    "start": "2024-11-01",
+    "end": "2024-12-31",
+    "precision": "season"
+  },
+  "area": "li-sound",
+  "place": {
+    "precision": "area",
+    "label": "Long Island beaches incl. Cutchogue, Sag Harbor, Southampton and the North Shore; NYMRC, Riverhead"
+  },
+  "evidence": "official-notice",
+  "basis": "NYMRC website and local TV report.",
+  "certainty": "confirmed",
+  "caveats": "Season start/end dates are approximate. 'Over 150' is a minimum, stored as 150. Locations span Peconic Bay and North Shore; area tag li-sound is approximate.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "New York Marine Rescue Center",
+      "title": "Cold Stunning",
+      "url": "https://nymarinerescue.org/our-animals/cold-stunning/",
+      "publishedOn": null,
+      "type": "organization",
+      "access": "open"
+    },
+    {
+      "publisher": "WABC-TV (ABC7 New York)",
+      "title": "Sea turtles stunned by drop in temperatures rescued on Long Island",
+      "url": "https://abc7ny.com/post/endangered-sea-turtles-stunned-drop-temperatures-rescued-long-island/15622889/",
+      "publishedOn": "2024-12-06",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

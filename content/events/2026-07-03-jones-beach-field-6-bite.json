@@ -1,0 +1,43 @@
+{
+  "title": "Swimmer bitten on foot at Jones Beach Field 6",
+  "summary": "On July 3, 2026, a man swimming at Jones Beach Field 6 was apparently bitten by a shark on the bottom of his left foot. He was taken to Nassau University Medical Center with injuries that were not life-threatening. Swimming was suspended for about an hour. That same morning, a shark sighting closed part of Rockaway Beach for an hour, a day after the Parks Department counted at least three sharks there.",
+  "kind": "incident",
+  "animals": [
+    {
+      "group": "shark",
+      "species": null,
+      "count": null,
+      "countNote": "Rockaway had at least 3 sharks reported the previous day"
+    }
+  ],
+  "occurred": {
+    "start": "2026-07-03",
+    "end": null,
+    "precision": "day"
+  },
+  "area": "li-south-shore",
+  "place": {
+    "precision": "named-place",
+    "label": "Jones Beach State Park, Field 6",
+    "point": [
+      40.596,
+      -73.483
+    ]
+  },
+  "evidence": "official-notice",
+  "basis": "Lifeguard and EMT response; Parks Department sighting reports.",
+  "certainty": "reported",
+  "caveats": "The date is inferred from 'Friday' and the publication date. The shark species was not identified; a search snippet suggested a small sand tiger, but I did not verify that.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "ABC7 New York",
+      "title": "Swimmer apparently bitten by shark at Jones Beach on Long Island",
+      "url": "https://abc7ny.com/post/swimmer-bitten-shark-jones-beach-field-6/19442343/",
+      "publishedOn": "2026-07-04",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

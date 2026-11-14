@@ -1,0 +1,59 @@
+{
+  "title": "NYSDEC monthly aerial whale surveys of the New York Bight (2017-2020)",
+  "summary": "Under contract to New York State DEC, Tetra Tech flew 36 monthly line-transect aerial surveys from Long Island's south shore to the shelf break, targeting six large whale species. The dataset records thousands of sightings of marine mammals, sea turtles, sharks and rays.",
+  "kind": "research",
+  "animals": [
+    {
+      "group": "whale",
+      "species": "Blue, fin, humpback, North Atlantic right, sei, sperm whales (targets)",
+      "count": null,
+      "countNote": "Dataset: 1,297 marine mammal sightings overall"
+    },
+    {
+      "group": "turtle",
+      "species": null,
+      "count": null,
+      "countNote": "474 sea turtle sightings"
+    },
+    {
+      "group": "shark",
+      "species": null,
+      "count": null,
+      "countNote": "308 ray and shark sightings combined"
+    }
+  ],
+  "occurred": {
+    "start": "2017-03-20",
+    "end": "2020-02-16",
+    "precision": "day"
+  },
+  "area": "ny-bight",
+  "place": {
+    "precision": "area",
+    "label": "New York Bight, ~43,449 sq km from the south shore of Long Island to the continental shelf break"
+  },
+  "evidence": "research-study",
+  "basis": "OBIS-SEAMAP dataset metadata for the NYSDEC/Tetra Tech surveys.",
+  "certainty": "confirmed",
+  "caveats": "The 318 large-whale sighting figure comes from a search snippet only (page returned 403).",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "OBIS-SEAMAP (Duke University)",
+      "title": "NYSDEC aerial surveys dataset",
+      "url": "https://seamap.env.duke.edu/dataset/2209/html",
+      "publishedOn": null,
+      "type": "research",
+      "access": "open"
+    },
+    {
+      "publisher": "Tethys (PNNL)",
+      "title": "Distribution and density of six large whale species in the New York Bight from monthly aerial surveys 2017 to 2020",
+      "url": "https://tethys.pnnl.gov/publications/distribution-density-six-large-whale-species-new-york-bight-monthly-aerial-surveys",
+      "publishedOn": null,
+      "type": "research",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Gotham Whale logs 152 whale sightings around NYC in 2016",
+  "summary": "Citizen-science group Gotham Whale reported a sharp jump in whale sightings in New York City waters for 2016 compared with the prior two years. The tallies were 87 sightings in 2014, 62 in 2015 and 152 in 2016.",
+  "kind": "research",
+  "animals": [
+    {
+      "group": "whale",
+      "species": "Mostly humpback whale",
+      "count": null,
+      "countNote": "152 whale sightings in 2016 (sightings, not individual whales)"
+    }
+  ],
+  "occurred": {
+    "start": "2016-01-01",
+    "end": "2016-12-31",
+    "precision": "year"
+  },
+  "area": "ny-bight",
+  "place": {
+    "precision": "area",
+    "label": "New York City waters (Gotham Whale survey area)"
+  },
+  "evidence": "research-study",
+  "basis": "Gotham Whale annual tally reported by amNY.",
+  "certainty": "reported",
+  "caveats": "The article's second column ('individual whales identified') exceeds sightings, so it may mean total animals counted rather than unique individuals; interpret cautiously.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "amNY",
+      "title": "Whale sightings spiked around NYC in 2016, nonprofit says",
+      "url": "https://www.amny.com/news/whale-sightings-spiked-around-nyc-in-2016-nonprofit-says-1.13657694",
+      "publishedOn": "2017-05-23",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

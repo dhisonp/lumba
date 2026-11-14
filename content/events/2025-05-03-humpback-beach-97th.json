@@ -1,0 +1,43 @@
+{
+  "title": "Decomposed humpback comes ashore at Beach 97th Street",
+  "summary": "A 42-foot male humpback, first spotted floating off the Rockaways by a whale-watching boat, washed ashore at Beach 97th Street on May 3, 2025. AMSEAS biologists did a necropsy on the beach. Decomposition was too advanced to determine a cause of death right away, though the whale was in good condition and had been feeding.",
+  "kind": "stranding",
+  "animals": [
+    {
+      "group": "whale",
+      "species": "Humpback whale",
+      "count": 1,
+      "countNote": "42-foot male"
+    }
+  ],
+  "occurred": {
+    "start": "2025-05-03",
+    "end": null,
+    "precision": "day"
+  },
+  "area": "rockaway-jamaica-bay",
+  "place": {
+    "precision": "named-place",
+    "label": "Beach 97th Street, Rockaway, Queens",
+    "point": [
+      40.5845,
+      -73.8195
+    ]
+  },
+  "evidence": "stranding-response",
+  "basis": "On-site necropsy by AMSEAS.",
+  "certainty": "confirmed",
+  "caveats": "The whale-watch boat detail comes from a McClatchy search snippet, not from a page I accessed. Pathology results are not reported.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "The Rockaway Times",
+      "title": "Dead Whale Washes Up on Beach 97th",
+      "url": "https://www.rockawaytimes.com/?p=39007",
+      "publishedOn": "2025-05-08",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

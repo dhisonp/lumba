@@ -1,0 +1,39 @@
+{
+  "title": "Three dolphins swim with kayakers in the Hudson off Pier 84",
+  "summary": "Kayakers paddling from the Pier 84 boathouse toward Edgewater, NJ, reported about three dolphins swimming near them in the Hudson. The encounter was captured on video and shared by local TV.",
+  "kind": "sighting",
+  "animals": [
+    {
+      "group": "dolphin",
+      "species": null,
+      "count": 3,
+      "countNote": "'About three' / 'at least 3'"
+    }
+  ],
+  "occurred": {
+    "start": "2022-08-14",
+    "end": null,
+    "precision": "day"
+  },
+  "area": "hudson-west-side",
+  "place": {
+    "precision": "area",
+    "label": "Hudson River between Pier 84 (Midtown Manhattan) and Edgewater, NJ"
+  },
+  "evidence": "photo-video",
+  "basis": "Kayaker video reported by CBS New York.",
+  "certainty": "reported",
+  "caveats": "Date inferred from 'Sunday' in an Aug 16, 2022 article. Species not stated.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "CBS New York",
+      "title": "See it: Kayakers spot dolphins swimming in the Hudson River",
+      "url": "https://cbsnews.com/newyork/news/hudson-river-dolphins",
+      "publishedOn": "2022-08-16",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

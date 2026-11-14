@@ -1,0 +1,39 @@
+{
+  "title": "Cold-stunned sea turtles strand on eastern Long Island beaches",
+  "summary": "By mid-December 2022, 36 hypothermic sea turtles had been found on eastern Long Island since mid-November, with 15 surviving, including Kemp's ridleys. The New York Marine Rescue Center relies on trained beach patrollers to find them on north-facing shores after strong north winds.",
+  "kind": "rescue",
+  "animals": [
+    {
+      "group": "turtle",
+      "species": "Kemp's ridley sea turtle (and others)",
+      "count": 36,
+      "countNote": "Found since mid-November as of Dec 19, 2022; 15 survived"
+    }
+  ],
+  "occurred": {
+    "start": "2022-11-15",
+    "end": "2022-12-19",
+    "precision": "month"
+  },
+  "area": "li-sound",
+  "place": {
+    "precision": "area",
+    "label": "Eastern Long Island north-facing beaches (e.g., Bootleggers Alley); NYMRC in Riverhead"
+  },
+  "evidence": "news-report",
+  "basis": "Local news citing New York Marine Rescue Center.",
+  "certainty": "confirmed",
+  "caveats": "'Mid-November' start is approximate. Exact beaches mostly unnamed; area tag li-sound is approximate (eastern LI/Peconic shores).",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "Shelter Island Reporter",
+      "title": "Spike in turtles in distress: 'Cold-stunned' turtles on local beaches",
+      "url": "https://shelterislandreporter.archive.timesreview.com/2022/12/spike-in-turtles-in-distress-cold-stunned-turtles-on-local-beaches/",
+      "publishedOn": "2022-12-19",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

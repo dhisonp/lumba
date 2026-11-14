@@ -1,0 +1,43 @@
+{
+  "title": "Cruise ship arrives in Brooklyn with dead sei whale on its bow",
+  "summary": "The MSC Meraviglia docked at the Brooklyn Cruise Terminal with a 44-foot endangered sei whale draped across its bow. NOAA towed the whale to Sandy Hook for a necropsy, found a broken right flipper and shoulder trauma, and opened an investigation.",
+  "kind": "stranding",
+  "animals": [
+    {
+      "group": "whale",
+      "species": "Sei whale",
+      "count": 1,
+      "countNote": "~44 ft"
+    }
+  ],
+  "occurred": {
+    "start": "2024-05-04",
+    "end": null,
+    "precision": "day"
+  },
+  "area": "harbor",
+  "place": {
+    "precision": "named-place",
+    "label": "Brooklyn Cruise Terminal (Red Hook); necropsy at Sandy Hook, NJ",
+    "point": [
+      40.683,
+      -74.009
+    ]
+  },
+  "evidence": "official-notice",
+  "basis": "Local TV citing NOAA Fisheries spokesperson.",
+  "certainty": "confirmed",
+  "caveats": "Date inferred from 'Saturday' in a May 8 article; search snippets give May 4, 2024. Whether the whale was alive when struck was unresolved.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "FOX 5 New York",
+      "title": "Cruise ship docks in NYC after 44-foot dead endangered whale found on bow",
+      "url": "https://www.fox5ny.com/news/cruise-ship-nyc-dead-endangered-whale",
+      "publishedOn": "2024-05-08",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

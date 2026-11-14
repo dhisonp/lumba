@@ -1,0 +1,43 @@
+{
+  "title": "Dead humpback whale washes ashore in Rockaway Park",
+  "summary": "A humpback whale estimated at 25 to 30 feet came ashore on Rockaway Beach after the Coast Guard spotted it floating offshore the evening before. The Atlantic Marine Conservation Society planned a necropsy with city agencies; cause of death was unknown at first.",
+  "kind": "stranding",
+  "animals": [
+    {
+      "group": "whale",
+      "species": "Humpback whale",
+      "count": 1,
+      "countNote": "Estimated 25-30 ft"
+    }
+  ],
+  "occurred": {
+    "start": "2017-04-04",
+    "end": null,
+    "precision": "day"
+  },
+  "area": "rockaway-jamaica-bay",
+  "place": {
+    "precision": "named-place",
+    "label": "Rockaway Beach near Beach 117th-118th Streets, Rockaway Park, Queens",
+    "point": [
+      40.579,
+      -73.838
+    ]
+  },
+  "evidence": "stranding-response",
+  "basis": "Local news report citing Coast Guard, AMCS and NYC Parks.",
+  "certainty": "confirmed",
+  "caveats": "A search snippet (phys.org/AP) said a necropsy found blunt-force trauma consistent with a vessel strike; not confirmed on a fetched page.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "QNS",
+      "title": "Dead humpback whale washed onto shores of Rockaway Park beach",
+      "url": "https://qns.com/story/2017/04/04/dead-humpback-whale-washed-shores-rockaway-park-beach/",
+      "publishedOn": "2017-04-04",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

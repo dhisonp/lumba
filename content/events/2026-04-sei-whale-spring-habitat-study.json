@@ -1,0 +1,55 @@
+{
+  "title": "Study: sei whales use the New York Bight as spring habitat",
+  "summary": "WCS and WHOI researchers analyzed acoustic recordings from 2017 to 2020 and found that about 95% of sei whale calls in the New York Bight happen from March to May. Calling is heavier in daylight, which overlaps with the busiest shipping hours. The authors suggest the endangered whales use the area seasonally rather than just passing through.",
+  "kind": "research",
+  "animals": [
+    {
+      "group": "whale",
+      "species": "Sei whale",
+      "count": null,
+      "countNote": null
+    }
+  ],
+  "occurred": {
+    "start": "2026-04-01",
+    "end": null,
+    "precision": "month"
+  },
+  "area": "ny-bight",
+  "place": {
+    "precision": "area",
+    "label": "New York Bight (waters off New York and New Jersey)"
+  },
+  "evidence": "research-study",
+  "basis": "Peer-reviewed passive acoustic study (Papadopoulos et al., WCS/WHOI), 2017-2020 data.",
+  "certainty": "confirmed",
+  "caveats": "The publication month comes from a search snippet of the WHOI release. Oceanographic's '06/04/26' date is ambiguous between April 6 and June 4. The journal was not named.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "Oceanographic Magazine",
+      "title": "Sei whales are sharing their spring habitat with USA's busiest port",
+      "url": "https://oceanographicmagazine.com/news/sei-whales-are-sharing-their-spring-habitat-with-usas-busiest-port/",
+      "publishedOn": null,
+      "type": "news",
+      "access": "open"
+    },
+    {
+      "publisher": "Woods Hole Oceanographic Institution",
+      "title": "Sei whale news release",
+      "url": "https://www.whoi.edu/press-room/news-release/sei-whale/",
+      "publishedOn": "2026-04-02",
+      "type": "research",
+      "access": "open"
+    },
+    {
+      "publisher": "WCS Newsroom",
+      "title": "New Study Reveals New York Bight Is a Key Spring Habitat for Endangered Sei Whales",
+      "url": "https://newsroom.wcs.org/News-Releases/articleType/ArticleView/articleId/26070/Sei-Whales-Take-Their-Spring-Break-in-Waters-Off-NY-and-NJ.aspx",
+      "publishedOn": null,
+      "type": "organization",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

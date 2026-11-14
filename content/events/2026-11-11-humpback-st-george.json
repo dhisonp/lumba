@@ -1,0 +1,51 @@
+{
+  "title": "Humpback lunge-feeds near St. George ferry terminal",
+  "summary": "On Wednesday, Nov 11, 2026, Gotham Whale filmed a humpback lunge-feeding in the Upper Bay near the St. George (Staten Island) ferry terminal. A container ship and a tug passed close by. This is very likely the whale that went up the Hudson the next day.",
+  "kind": "sighting",
+  "animals": [
+    {
+      "group": "whale",
+      "species": "Humpback whale",
+      "count": 1,
+      "countNote": "described as juvenile; not individually identified"
+    }
+  ],
+  "occurred": {
+    "start": "2026-11-11",
+    "end": null,
+    "precision": "day"
+  },
+  "area": "harbor",
+  "place": {
+    "precision": "named-place",
+    "label": "Upper Bay near the St. George ferry terminal, Staten Island",
+    "point": [
+      40.6437,
+      -74.0736
+    ]
+  },
+  "evidence": "photo-video",
+  "basis": "Video by Gotham Whale.",
+  "certainty": "confirmed",
+  "caveats": "The articles say 'Wednesday' without a calendar date; Nov 11, 2026 is inferred from the publication dates.",
+  "story": "humpback-harbor-hudson-2026-11",
+  "sources": [
+    {
+      "publisher": "FOX Weather",
+      "title": "See it: Juvenile humpback whale spotted swimming through murky waters of the New York Harbor",
+      "url": "https://www.foxweather.com/earth-space/humpback-whale-seen-new-york-harbor",
+      "publishedOn": "2026-11-13",
+      "type": "news",
+      "access": "open"
+    },
+    {
+      "publisher": "New York Post (via Yahoo News)",
+      "title": "Humpback whale spotted in NYC waters as experts issue warning to boaters",
+      "url": "https://www.yahoo.com/news/science/articles/humpback-whale-spotted-nyc-waters-221004952.html",
+      "publishedOn": "2026-11-12",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

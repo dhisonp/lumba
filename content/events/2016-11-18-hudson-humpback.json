@@ -1,0 +1,47 @@
+{
+  "title": "Humpback whale spends days in the Hudson off Manhattan's West Side",
+  "summary": "A humpback whale lingered in the Hudson River for several days in November 2016, seen near the George Washington Bridge and passing the Upper West Side. Coverage at the time linked the visit to feeding on menhaden; the animal became known as 'Gotham'.",
+  "kind": "sighting",
+  "animals": [
+    {
+      "group": "whale",
+      "species": "Humpback whale",
+      "count": 1,
+      "countNote": null
+    }
+  ],
+  "occurred": {
+    "start": "2016-11-18",
+    "end": "2016-11-19",
+    "precision": "day"
+  },
+  "area": "hudson-west-side",
+  "place": {
+    "precision": "area",
+    "label": "Hudson River near the George Washington Bridge (Nov 18) and off the Upper West Side at about W. 70th St (Nov 19)"
+  },
+  "evidence": "photo-video",
+  "basis": "Reader photo and park police post reported by local news; later Gotham Whale-sourced follow-up.",
+  "certainty": "confirmed",
+  "caveats": "Search snippets say it was first seen near the Statue of Liberty a day before Nov 18 (i.e., ~Nov 17); the exact first and last dates of the visit were not confirmed on a fetched page.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "West Side Rag",
+      "title": "Humpback Whale Spotted in the Hudson River",
+      "url": "https://www.westsiderag.com/2016/11/19/humpback-whale-spotted-in-the-hudson-river",
+      "publishedOn": "2016-11-19",
+      "type": "news",
+      "access": "open"
+    },
+    {
+      "publisher": "amNY",
+      "title": "Whale sightings spiked around NYC in 2016, nonprofit says",
+      "url": "https://www.amny.com/news/whale-sightings-spiked-around-nyc-in-2016-nonprofit-says-1.13657694",
+      "publishedOn": "2017-05-23",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Acoustic buoy triggers right whale Slow Zone southeast of New York",
+  "summary": "On Feb 19, 2026, the WHOI New York Bight SE buoy detected North Atlantic right whale calls. NOAA Fisheries then declared a voluntary Slow Zone southeast of New York City through March 6, 2026, asking mariners to avoid the area or keep to 10 knots or less.",
+  "kind": "acoustic",
+  "animals": [
+    {
+      "group": "whale",
+      "species": "North Atlantic right whale",
+      "count": null,
+      "countNote": "acoustic detection; number not stated"
+    }
+  ],
+  "occurred": {
+    "start": "2026-02-19",
+    "end": "2026-03-06",
+    "precision": "day"
+  },
+  "area": "ny-bight",
+  "place": {
+    "precision": "area",
+    "label": "Southeast of New York, NY (40°01'-40°31'N, 72°53'-73°33'W)"
+  },
+  "evidence": "acoustic-detection",
+  "basis": "Acoustic detection on WHOI New York Bight SE buoy; NOAA Fisheries bulletin.",
+  "certainty": "confirmed",
+  "caveats": null,
+  "story": null,
+  "sources": [
+    {
+      "publisher": "NOAA Fisheries (GovDelivery)",
+      "title": "New Right Whale Slow Zone and Extension: SE of New York, NY and SW of Nantucket, MA",
+      "url": "https://content.govdelivery.com/accounts/USNOAAFISHERIES/bulletins/40ad7cd",
+      "publishedOn": "2026-02-20",
+      "type": "official",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

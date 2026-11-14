@@ -1,0 +1,47 @@
+{
+  "title": "String of shark bites on Long Island's south shore, summer 2022",
+  "summary": "Long Island saw six reported shark bites in about three weeks, starting with a possible bite at Jones Beach and including two lifeguards bitten during training exercises at Smith Point and Ocean Beach. Later bites hit a surfer at Smith Point, a man at Seaview and a teen at Kismet; none were reported as fatal.",
+  "kind": "incident",
+  "animals": [
+    {
+      "group": "shark",
+      "species": null,
+      "count": null,
+      "countNote": "Six bite incidents; one surfer believed it was a sand tiger"
+    }
+  ],
+  "occurred": {
+    "start": "2022-06-30",
+    "end": "2022-07-20",
+    "precision": "day"
+  },
+  "area": "li-south-shore",
+  "place": {
+    "precision": "area",
+    "label": "Jones Beach; Smith Point County Park; Ocean Beach, Seaview and Kismet on Fire Island"
+  },
+  "evidence": "news-report",
+  "basis": "Local news compiling county/police reports.",
+  "certainty": "reported",
+  "caveats": "The June 30 Jones Beach incident was described only as a 'possible' bite. Species not confirmed for most bites.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "Long Island Press",
+      "title": "6th Long Island Shark Bite in 3 Weeks Reported on Fire Island",
+      "url": "https://longislandpress.com/2022/07/20/6th-long-island-shark-bite-in-3-weeks-reported-on-fire-island",
+      "publishedOn": "2022-07-20",
+      "type": "news",
+      "access": "open"
+    },
+    {
+      "publisher": "NBC New York",
+      "title": "Shark attack at Smith Point Beach (2022)",
+      "url": "https://nbcnewyork.com/news/local/shark-attack-long-island-smith-point-beach-2022/3772504",
+      "publishedOn": "2022-07-13",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

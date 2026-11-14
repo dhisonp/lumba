@@ -1,0 +1,39 @@
+{
+  "title": "Seal-human encounters on NYC beaches rise 45% in 2020",
+  "summary": "The New York Marine Rescue Center said reported human-seal encounters in New York City rose 45% in 2020, its highest total in a decade, with some people pulling seals into the water or feeding them. Harbor and grey seals were the most common visitors to beaches such as the Rockaways and Staten Island.",
+  "kind": "conservation",
+  "animals": [
+    {
+      "group": "seal",
+      "species": "Harbor seal; grey seal; harp seal",
+      "count": null,
+      "countNote": "16 reported human–seal encounters in 2020 through Nov 23 — encounters, not seals"
+    }
+  ],
+  "occurred": {
+    "start": "2020-01-01",
+    "end": "2020-11-23",
+    "precision": "year"
+  },
+  "area": "harbor",
+  "place": {
+    "precision": "area",
+    "label": "NYC beaches including the Rockaways (Queens) and Staten Island"
+  },
+  "evidence": "news-report",
+  "basis": "NYMRC figures reported by the Queens Daily Eagle.",
+  "certainty": "reported",
+  "caveats": "Encounters span multiple NYC shorelines; area tag 'harbor' is approximate (also Rockaway).",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "Queens Daily Eagle",
+      "title": "Seal sightings are up in NYC, but the marine mammals aren't as cuddly as they seem",
+      "url": "https://queenseagle.com/all/2020/11/23/seal-sightings-are-up-in-nyc-but-the-marine-mammals-arent-as-cuddly-as-they-seem",
+      "publishedOn": "2020-11-23",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

@@ -1,0 +1,112 @@
+@import "tailwindcss";
+@config "../tailwind.config.ts";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/700.css";
+
+@font-face {
+  font-family: "Luxi Sans";
+  src: url("./fonts/luxisr.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Luxi Sans";
+  src: url("./fonts/luxisb.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Go Mono";
+  src: url("./fonts/Go-Mono.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Go Mono";
+  src: url("./fonts/Go-Mono-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@layer base {
+  body {
+    @apply bg-gray-100 font-text text-black antialiased;
+  }
+
+  /* Go Mono ships 400 and 700 only; never let the browser fake the rest. */
+  .font-mono {
+    font-synthesis: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+
+  :focus-visible {
+    outline: 2px solid #000000;
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: #000000;
+    color: #ffffff;
+  }
+}
+
+@layer components {
+  .control-select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='5' viewBox='0 0 8 5'%3E%3Cpath d='M0 0h8L4 5z' fill='%23000'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.5rem center;
+    padding-right: 1.5rem;
+  }
+}
+
+/* Leaflet: strip its rounded, shadowed chrome down to Ardent hairlines. */
+.leaflet-container {
+  font-family: "Go Mono", monospace;
+  background: #f5f5f5;
+}
+/* Basemap color would compete with semantic color; the land and water read fine in gray. */
+.leaflet-tile-pane {
+  filter: grayscale(1) contrast(0.9) brightness(1.05);
+}
+.leaflet-bar,
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  border: 1px solid #000000 !important;
+}
+.leaflet-bar a {
+  color: #000000;
+}
+.leaflet-popup-content {
+  margin: 0.5rem;
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+.leaflet-control-attribution {
+  font-size: 0.75rem;
+}
+.map-marker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #000000;
+  background: #ffffff;
+  color: #000000;
+  font-family: "Go Mono", monospace;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1;
+}
+.map-marker[data-recent="true"] {
+  background: #000000;
+  color: #ffffff;
+}

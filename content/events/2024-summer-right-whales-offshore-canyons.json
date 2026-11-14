@@ -1,0 +1,39 @@
+{
+  "title": "At least 82 right whales seen in offshore canyons south of Long Island",
+  "summary": "New England Aquarium survey flights in late July and August 2024 counted at least 82 North Atlantic right whales 40 to 70 miles south of Long Island, with 56 on a single flight. Scientists were surprised to find roughly a fifth of the species gathered in this heavily trafficked area, likely following food.",
+  "kind": "research",
+  "animals": [
+    {
+      "group": "whale",
+      "species": "North Atlantic right whale",
+      "count": 82,
+      "countNote": "At least 82 individuals; 56 on one flight"
+    }
+  ],
+  "occurred": {
+    "start": "2024-07-15",
+    "end": "2024-08-31",
+    "precision": "season"
+  },
+  "area": "ny-bight",
+  "place": {
+    "precision": "area",
+    "label": "Hudson and Block submarine canyons, ~40-70 miles south of Long Island"
+  },
+  "evidence": "research-study",
+  "basis": "New England Aquarium aerial survey reported by CBS News.",
+  "certainty": "confirmed",
+  "caveats": "Exact flight dates not given ('late July and August'); occurredStart is approximate.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "CBS News",
+      "title": "Unusual sighting of endangered right whales off New York has scientists concerned",
+      "url": "https://www.cbsnews.com/news/right-whales-long-island-new-york",
+      "publishedOn": "2024-09-24",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

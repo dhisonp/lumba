@@ -1,0 +1,57 @@
+{
+  "title": "WCS survey finds whales feeding 25-35 miles south of Long Island",
+  "summary": "On June 29, 2026, a WCS research cruise found humpbacks bubble-net feeding, including mothers with calves, along with lunge-feeding fin whales, minke whales, and bow-riding common dolphins. They were gathered on dense baitfish 25 to 35 miles south of Long Island. One fin whale had injuries consistent with a vessel strike.",
+  "kind": "research",
+  "animals": [
+    {
+      "group": "whale",
+      "species": "Humpback whale",
+      "count": null,
+      "countNote": "includes mothers with calves"
+    },
+    {
+      "group": "whale",
+      "species": "Fin whale",
+      "count": null,
+      "countNote": "one with vessel-strike injuries"
+    },
+    {
+      "group": "whale",
+      "species": "Minke whale",
+      "count": null,
+      "countNote": null
+    },
+    {
+      "group": "dolphin",
+      "species": "Common dolphin",
+      "count": null,
+      "countNote": null
+    }
+  ],
+  "occurred": {
+    "start": "2026-06-29",
+    "end": null,
+    "precision": "day"
+  },
+  "area": "ny-bight",
+  "place": {
+    "precision": "area",
+    "label": "About 25-35 miles south of Long Island, New York Bight"
+  },
+  "evidence": "research-study",
+  "basis": "WCS New York Bight Program vessel survey (NMFS permit 27057).",
+  "certainty": "confirmed",
+  "caveats": "The release gives no counts.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "WCS Newsroom",
+      "title": "A Remarkable Day Highlights the Waters off New York and New Jersey as Important Feeding Habitat for Whales on the Atlantic Coast",
+      "url": "https://newsroom.wcs.org/News-Releases/articleType/ArticleView/articleId/26459/A-Remarkable-Day-Highlights-the-Waters-off-New-York-and-New-Jersey-as-Important-Feeding-Habitat-for-Whales-on-the-Atlantic-Coast.aspx",
+      "publishedOn": "2026-07-28",
+      "type": "organization",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

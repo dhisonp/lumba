@@ -1,0 +1,43 @@
+{
+  "title": "Endangered sei whale washes ashore at Rockaway; necropsy points to vessel strike",
+  "summary": "A 45-foot male sei whale came ashore at Beach 96th Street in Rockaway on March 26, 2026, a day after it was seen floating offshore. The Atlantic Marine Conservation Society led a necropsy the next day. It found a well-fed whale with heavy bruising on its right side, consistent with a suspected vessel strike. The whale was buried on the beach.",
+  "kind": "stranding",
+  "animals": [
+    {
+      "group": "whale",
+      "species": "Sei whale",
+      "count": 1,
+      "countNote": "45-foot male"
+    }
+  ],
+  "occurred": {
+    "start": "2026-03-26",
+    "end": "2026-03-27",
+    "precision": "day"
+  },
+  "area": "rockaway-jamaica-bay",
+  "place": {
+    "precision": "named-place",
+    "label": "Beach 96th Street, Rockaway, Queens",
+    "point": [
+      40.585,
+      -73.817
+    ]
+  },
+  "evidence": "stranding-response",
+  "basis": "Necropsy by AMSEAS with partner organizations.",
+  "certainty": "confirmed",
+  "caveats": "Cause of death is preliminary until histopathology comes back, which could take months.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "The Rockaway Times",
+      "title": "Sei It Isn't So",
+      "url": "https://www.rockawaytimes.com/?p=43529",
+      "publishedOn": "2026-04-02",
+      "type": "news",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

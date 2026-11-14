@@ -1,0 +1,39 @@
+{
+  "title": "Study: humpbacks visiting the NY-NJ area stay weeks and return",
+  "summary": "A Rutgers-led study with Gotham Whale and over 20 partner groups, using 2011-2018 sighting data, found most humpbacks in the New York Bight apex were seen more than once, staying on average about 38 days and often returning the next year. Many were young whales from the Gulf of Maine feeding population, likely drawn by menhaden.",
+  "kind": "research",
+  "animals": [
+    {
+      "group": "whale",
+      "species": "Humpback whale",
+      "count": null,
+      "countNote": "Individual count not stated in release"
+    }
+  ],
+  "occurred": {
+    "start": "2022-07-14",
+    "end": null,
+    "precision": "day"
+  },
+  "area": "ny-bight",
+  "place": {
+    "precision": "area",
+    "label": "New York Bight Apex (NY and NJ coastal waters)"
+  },
+  "evidence": "research-study",
+  "basis": "Rutgers news release on a Journal of the Marine Biological Association of the UK paper.",
+  "certainty": "confirmed",
+  "caveats": "occurredStart is the release date of the study, not a field event.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "Rutgers University",
+      "title": "Humpback Whales That Visit New York, New Jersey Stay Longer and Visit Again",
+      "url": "https://www.rutgers.edu/index%2Ephp/news/humpback-whales-visit-new-york-new-jersey-stay-longer-and-visit-again",
+      "publishedOn": "2022-07-14",
+      "type": "organization",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}

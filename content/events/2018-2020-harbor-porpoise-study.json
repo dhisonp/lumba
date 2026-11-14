@@ -1,0 +1,47 @@
+{
+  "title": "WCS study: harbor porpoises use NY Harbor year-round, peaking Feb-June",
+  "summary": "WCS researchers using acoustic recorders in the NY-NJ Harbor Estuary found harbor porpoises present at low levels throughout the year, with a seasonal peak from February to June. Water temperature and chlorophyll were significant predictors of their presence.",
+  "kind": "research",
+  "animals": [
+    {
+      "group": "porpoise",
+      "species": "Harbor porpoise",
+      "count": null,
+      "countNote": null
+    }
+  ],
+  "occurred": {
+    "start": "2018-01-01",
+    "end": "2020-12-31",
+    "precision": "year"
+  },
+  "area": "harbor",
+  "place": {
+    "precision": "area",
+    "label": "New York-New Jersey Harbor Estuary"
+  },
+  "evidence": "research-study",
+  "basis": "WCS press release on a Frontiers in Marine Science paper.",
+  "certainty": "confirmed",
+  "caveats": "Study period (2018-2020) and recorder count come from a search snippet of the paper, not the fetched press release. Frontiers URL taken from search results; not fetched.",
+  "story": null,
+  "sources": [
+    {
+      "publisher": "Wildlife Conservation Society",
+      "title": "Small Shy Porpoise Is a Frequent Visitor to the Busy New York Harbor",
+      "url": "https://newsroom.wcs.org/News-Releases/articleType/ArticleView/articleId/19368/Small-Shy-Porpoise-Is-a-Frequent-Visitor-to-the-Busy-New-York-Harbor.aspx",
+      "publishedOn": "2023-07-20",
+      "type": "organization",
+      "access": "open"
+    },
+    {
+      "publisher": "Frontiers in Marine Science",
+      "title": "Harbour porpoise in the NY-NJ Harbour Estuary (doi 10.3389/fmars.2023.1167945)",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2023.1167945/pdf",
+      "publishedOn": null,
+      "type": "research",
+      "access": "open"
+    }
+  ],
+  "addedOn": "2026-11-13"
+}
