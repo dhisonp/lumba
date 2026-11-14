@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { classify } from "./classify";
 import { feeds, splitPublisher } from "./ingest";
-import { parseRss } from "./rss";
+import { parseRss, unwrapRedirect } from "./rss";
 
 describe("parseRss", () => {
   it("reads CDATA, entities and dates", () => {
@@ -14,6 +14,12 @@ describe("parseRss", () => {
       { title: "Whale & friends", link: "https://example.com/a", publishedAt: "2026-11-12T22:10:04.000Z", description: "Hi", source: "New York Post" },
       { title: "Old scheme", link: "https://patch.com/x", publishedAt: null, description: "", source: null },
     ]);
+  });
+});
+
+describe("unwrapRedirect", () => {
+  it("returns the article behind a Bing click-tracking link", () => {
+    expect(unwrapRedirect("http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=1&url=https%3a%2f%2fnypost.com%2fa&c=1")).toBe("https://nypost.com/a");
   });
 });
 
@@ -44,5 +50,8 @@ describe("classify", () => {
     "Jets fall to Miami Dolphins at MetLife",
     "Whale watching season opens in Monterey",
     "New ice rink opens in Brooklyn",
+    "Great white shark Goodall spotted off Long Beach Island during migration",
+    "Meet the Long Island Sharks: The Exciting Cinderella Team",
+    "Dolphins name new starting QB following injury in New York",
   ])("rejects %s", (title) => expect(classify(title, "")).toBeNull());
 });

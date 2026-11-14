@@ -35,11 +35,11 @@ const places: [AreaId, RegExp][] = [
 const metro = /\b(new york city|nyc|new york's|manhattan|brooklyn|queens|the bronx|long island|new jersey shore|jersey shore)\b/i;
 
 const offTopic =
-  /\b(navy seals?|seal(ed|s)? (the|a|of)|seal of approval|shark tank|loan sharks?|card sharks?|ncaa|nfl|nhl|nba|mlb|espn|liu|long island university|jets|giants|islanders|rangers|knicks|nets|mets|yankees|miami dolphins|san jose sharks|roster|schedule|playoffs?|quarterback|touchdown|scores?|hudson bay|hudson valley|whale of a)\b/i;
+  /\b(navy seals?|seal(ed|s)? (the|a|of)|seal of approval|shark tank|loan sharks?|card sharks?|ncaa|nfl|nhl|nba|mlb|espn|liu|long island university|long island sharks|qb|coach|draft|jets|giants|islanders|rangers|knicks|nets|mets|yankees|miami dolphins|san jose sharks|roster|schedule|playoffs?|quarterback|touchdown|scores?|hudson bay|hudson valley|whale of a)\b/i;
 
 /* A story that names another coast is about that coast, even if it mentions Long Island. */
 const elsewhere =
-  /\b(cape cod|massachusetts|maine|florida|california|hawaii|alaska|australia|carolina|gulf of mexico|new orleans|mississippi|virginia|maryland|delaware|rhode island|nantucket|martha's vineyard|canada|uk|britain|bay area|puget sound)\b/i;
+  /\b(long beach island|lbi|cape cod|massachusetts|maine|florida|california|hawaii|alaska|australia|carolina|gulf of mexico|new orleans|mississippi|virginia|maryland|delaware|rhode island|nantucket|martha's vineyard|canada|uk|britain|bay area|puget sound)\b/i;
 
 const kinds: [NewsKind, RegExp][] = [
   ["stranding", /\b(wash(es|ed)? (up|ashore)|beached|stranded|strands|carcass|dead|necropsy|died)\b/i],

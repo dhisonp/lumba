@@ -50,7 +50,7 @@ Cron Triggers all fit the free tier at this volume.
 
 ### How the automatic news works
 
-1. **Cron (hourly)** — `worker/ingest.ts` fetches each feed in `feeds`, parses RSS
+1. **Cron (hourly)** — `worker/ingest.ts` fetches each feed in `feeds` (Bing and Google News searches plus publisher RSS), parses RSS
    (`worker/rss.ts`), drops items older than 45 days, and runs `worker/classify.ts` on the headline:
    it needs a marine animal *in the headline* and an NYC place (or "NYC"/"Long Island") in the
    headline or description, and rejects sports teams, Navy SEALs, other coasts, etc.
@@ -119,7 +119,8 @@ file and field named. Commit and deploy to publish.
 | NOAA Fisheries | Curated | No news feed. ArcGIS slow-zone and stranding layers are public (CORS) — the most promising next automation. |
 | NYS DEC | Curated | RSS feed is empty. |
 | WHOI/WCS NY Bight buoys | Curated | Daily detections are an HTML table only, no license stated. Automate only with WHOI's permission. |
-| Google News search RSS | **Automatic** | Two marine-life searches (NYC, Long Island), hourly. Free, no key, publicly offered by Google. I have not verified Google's terms for this use — check them before relying on it, especially for anything commercial. Links are Google redirects to the original article. |
+| Bing News search RSS | **Automatic** | Nine short marine-life queries (e.g. "whale New York", "shark Rockaway"), hourly; Bing ignores long OR queries. Free, no key; links unwrap to the original article. Works from Cloudflare Workers. I have not verified Bing's terms for this use. |
+| Google News search RSS | **Automatic, blocked in production** | Two marine-life searches (NYC, Long Island), hourly. Works from a home connection but returns HTTP 503 to Cloudflare Workers, so in production it records a failed run each hour and Bing carries the load. Free, no key, publicly offered by Google. I have not verified Google's terms for this use — check them before relying on it, especially for anything commercial. Links are Google redirects to the original article. |
 | Local publishers' RSS | **Automatic** | Gothamist, ABC7, NY Post, amNY, West Side Rag, Brooklyn Paper, QNS, Rockaway Times, SILive, Patch, Long Island Press, Riverhead News-Review, NYMRC — hourly, keyword-filtered. Hell Gate, News 12, 27east and FOX Weather feeds returned 404. |
 | GDELT DOC API | Unavailable | Free, but rate-limited this machine with HTTP 429 on every request; too unreliable from shared Worker IPs. |
 | WhaleMap | Unavailable | Data reuse requires contributor permission. |

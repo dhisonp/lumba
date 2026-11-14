@@ -36,19 +36,30 @@ function isoDate(value: string | null): string | null {
   return Number.isNaN(time) ? null : new Date(time).toISOString();
 }
 
+/* Bing News links are click-tracking redirects that carry the article URL in `url`. */
+export function unwrapRedirect(link: string): string {
+  try {
+    const parsed = new URL(link);
+    if (parsed.hostname.endsWith("bing.com") && parsed.pathname.includes("apiclick")) return parsed.searchParams.get("url") ?? link;
+  } catch {
+    /* not a URL; the caller rejects it */
+  }
+  return link;
+}
+
 export function parseRss(xml: string): FeedItem[] {
   const items: FeedItem[] = [];
   for (const [, body = ""] of xml.matchAll(/<item(?:\s[^>]*)?>([\s\S]*?)<\/item>/gi)) {
     const title = field(body, "title");
     /* Some publishers (Patch) still emit http links; their sites serve https. */
-    const link = field(body, "link")?.replace(/^http:\/\//, "https://");
+    const link = unwrapRedirect(field(body, "link") ?? "").replace(/^http:\/\//, "https://");
     if (!title || !link || !link.startsWith("https://")) continue;
     items.push({
       title,
       link,
       publishedAt: isoDate(field(body, "pubDate") ?? field(body, "dc:date")),
       description: field(body, "description") ?? "",
-      source: field(body, "source"),
+      source: field(body, "source") ?? field(body, "News:Source"),
     });
   }
   return items;
