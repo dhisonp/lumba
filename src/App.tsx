@@ -121,11 +121,20 @@ function Masthead({ compact }: { compact: boolean }) {
     </header>
       {!compact && (
         <div className="px-4 pb-2 pt-8 sm:px-6 sm:pt-10">
-          <h1 className="font-sans text-4xl font-bold tracking-tight text-black sm:text-6xl">What’s been seen in our waters</h1>
+          <h1 className="font-sans text-4xl font-bold tracking-tight text-black sm:text-6xl">
+            Documented marine life near New York’s waterfront
+          </h1>
           <p className="mt-4 max-w-prose text-pretty font-text text-lg text-black">
-            Whales, dolphins, seals, sharks and sea turtles around New York City — with real dates, honest locations, and
-            links to the original reports.
+            On a walk along the Hudson or West Side, an afternoon at Rockaway, or a trip through the harbor, Lumba shows
+            what has been reported nearby — whales, dolphins, seals, and the rest — with real dates and links to the
+            original sightings and articles. This is not a live tracker, a forecast, or a guarantee of what you will see
+            today.
           </p>
+          <ul className="mt-4 max-w-prose space-y-1 font-text text-sm text-black">
+            <li>Browse by place or catch up on the latest entries</li>
+            <li>See how recent nearby reports are and whether they are worth watching</li>
+            <li>Read the sourced backstory on a headline you heard about</li>
+          </ul>
           <p className="mt-3 font-text text-sm text-gray-600">
             {events.length} curated events since {oldestYear}
             {news.state === "ok" && ` · ${news.items.length} headlines collected automatically`}
