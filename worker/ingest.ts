@@ -14,8 +14,8 @@ interface Feed {
   publisher: string | null;
 }
 
-const google = (query: string) =>
-  `https://news.google.com/rss/search?${new URLSearchParams({ q: `${query} when:7d`, hl: "en-US", gl: "US", ceid: "US:en" })}`;
+const google = (query: string, days = 7) =>
+  `https://news.google.com/rss/search?${new URLSearchParams({ q: `${query} when:${days}d`, hl: "en-US", gl: "US", ceid: "US:en" })}`;
 
 /* Bing's RSS search ignores long OR queries, so it gets several short ones; classify() does the filtering. */
 const bing = (query: string) => `https://www.bing.com/news/search?${new URLSearchParams({ q: query, format: "RSS", setlang: "en-us" })}`;
@@ -26,6 +26,8 @@ const ANIMALS = '(whale OR whales OR humpback OR dolphin OR dolphins OR porpoise
 export const feeds: Feed[] = [
   { id: "google-news-nyc", publisher: null, url: google(`${ANIMALS} (Hudson OR Rockaway OR "Staten Island" OR "East River" OR "Coney Island" OR "New York Harbor" OR "Jamaica Bay" OR NYC OR "New York City")`) },
   { id: "google-news-long-island", publisher: null, url: google(`${ANIMALS} ("Long Island" OR Hamptons OR Montauk OR "Fire Island" OR "Jones Beach" OR "Long Beach" OR "Long Island Sound")`) },
+  { id: "google-news-rescue", publisher: null, url: google('"New York Marine Rescue Center"', 30) },
+  { id: "google-news-jersey-shore", publisher: null, url: google('(whale OR dolphin OR seal OR shark OR "sea turtle") ("Sandy Hook" OR "Jersey Shore")', 30) },
   ...BING_QUERIES.map((q) => ({ id: `bing-${q.toLowerCase().replace(/\s+/g, "-")}`, publisher: null, url: bing(q) })),
   { id: "gothamist", publisher: "Gothamist", url: "https://gothamist.com/feed" },
   { id: "abc7ny", publisher: "ABC7 New York", url: "https://abc7ny.com/feed/" },

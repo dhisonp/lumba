@@ -1,4 +1,5 @@
 import type { FeedRun, NewsItem, NewsResponse, Observation, ObservationGroup, ObservationsResponse } from "./api";
+import { isExcludedHeadline } from "./classify";
 import { ingestAll } from "./ingest";
 
 /*
@@ -129,7 +130,7 @@ async function readNews(db: D1Database): Promise<NewsResponse> {
     const runs = await db.prepare("SELECT feed, ran_at, ok, fetched, accepted, error FROM ingest_runs ORDER BY feed").all<RunRow>();
     return {
       status: "ok",
-      items: items.results.map((r) => ({
+      items: items.results.filter((r) => !isExcludedHeadline(r.title)).map((r) => ({
         id: r.id,
         url: r.url,
         title: r.title,
